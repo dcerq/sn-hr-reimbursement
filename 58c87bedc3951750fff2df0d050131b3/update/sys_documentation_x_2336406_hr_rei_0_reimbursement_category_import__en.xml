@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Reimbursement Category Import" language="en" table="x_2336406_hr_rei_0_reimbursement_category_import">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Reimbursement Category Import</label>
+            <language>en</language>
+            <name>x_2336406_hr_rei_0_reimbursement_category_import</name>
+            <plural>Reimbursement Category Imports</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-22 01:18:29</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Reimbursement Category Import</sys_name>
+            <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+            <sys_update_name>sys_documentation_x_2336406_hr_rei_0_reimbursement_category_import__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-22 01:18:29</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

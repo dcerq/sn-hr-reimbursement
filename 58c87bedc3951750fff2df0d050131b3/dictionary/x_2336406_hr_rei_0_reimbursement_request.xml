@@ -10,9 +10,9 @@
         <element default="javascript:gs.getUserID()" label="Requester" mandatory="true" max_length="32" name="requester" reference="sys_user" type="reference"/>
         <element choice="1" default="pending" hint="Current status of the BRL-to-USD currency conversion integration." label="Integration Status" max_length="255" name="integration_status" read_only="true" read_only_option="display_read_only" type="choice">
             <choice>
-                <element inactive_on_update="false" label="success" sequence="1" value="success"/>
-                <element inactive_on_update="false" label="pending" sequence="0" value="pending"/>
-                <element inactive_on_update="false" label="error" sequence="2" value="error"/>
+                <element inactive_on_update="false" label="Success" sequence="1" value="success"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Error" sequence="2" value="error"/>
             </choice>
         </element>
         <element label="Integration Message" max_length="4000" name="integration_message" read_only="true" read_only_option="display_read_only" type="string"/>
