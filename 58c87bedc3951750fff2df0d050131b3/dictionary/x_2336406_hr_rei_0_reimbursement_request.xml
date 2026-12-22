@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f39b3365c3d51750fff2df0d05013163" extends="task" label="Reimbursement Request" max_length="40" name="x_2336406_hr_rei_0_reimbursement_request" type="collection">
+        <element hint="Justification provided by the manager when rejecting the reimbursement request." label="Rejection Reason" max_length="4000" name="rejection_reason" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Last Integration Attempt" max_length="40" name="last_integration_attempt" read_only="true" read_only_option="display_read_only" type="glide_date_time"/>
+        <element label="Exchange Rate" max_length="40" name="exchange_rate" read_only="true" read_only_option="display_read_only" type="float"/>
+        <element default="0" label="Integration Retries" max_length="40" name="integration_retries" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element hint="Reimbursement amount in Brazilian Reais (BRL) informed by the requester." label="Amount (BRL)" mandatory="true" max_length="40" name="amount_brl" type="float"/>
+        <element hint="Date when the expense occurred. Future dates are not allowed." label="Expense Date" mandatory="true" max_length="40" name="expense_date" type="glide_date"/>
+        <element hint="Reimbursement amount automatically converted to US Dollars (USD) via Free Currency API." label="Amount (USD)" max_length="40" name="amount_usd" read_only="true" read_only_option="display_read_only" type="float"/>
+        <element default="javascript:gs.getUserID()" label="Requester" mandatory="true" max_length="32" name="requester" reference="sys_user" type="reference"/>
+        <element choice="1" default="pending" hint="Current status of the BRL-to-USD currency conversion integration." label="Integration Status" max_length="255" name="integration_status" read_only="true" read_only_option="display_read_only" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="success" sequence="1" value="success"/>
+                <element inactive_on_update="false" label="pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="error" sequence="2" value="error"/>
+            </choice>
+        </element>
+        <element label="Integration Message" max_length="4000" name="integration_message" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element hint="Reimbursement category that determines which HR resolver group will handle the request after approval." label="Category" mandatory="true" max_length="32" name="category" reference="x_2336406_hr_rei_0_reimbursement_category" reference_qual="active=true" reference_qual_condition="active=true" type="reference"/>
+    </element>
+</database>

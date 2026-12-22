@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4d99b361c3d51750fff2df0d05013152" label="Reimbursement Category" max_length="40" name="x_2336406_hr_rei_0_reimbursement_category" type="collection">
+        <element hint="HR resolver group responsible for processing and paying requests of this category." label="Resolver Group" max_length="32" name="resolver_group" reference="sys_user_group" type="reference"/>
+        <element display="true" hint="Name of the reimbursement category (e.g., Meals, Travel, Accommodation)." label="Name" max_length="100" name="name" type="string"/>
+        <element default="true" hint="Indicates whether this category is active for new requests. Uncheck to soft-delete without breaking historical records." label="Active" max_length="40" name="active" type="boolean"/>
+        <index name="index">
+            <element name="resolver_group"/>
+        </index>
+    </element>
+</database>
