@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="user_criteria">
+    <user_criteria action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <company/>
+        <department/>
+        <group>535ccf35c3dd5750fff2df0d0501315d,5ddbc335c3dd5750fff2df0d0501316c</group>
+        <location/>
+        <match_all>false</match_all>
+        <name>Reimbursement Requesters</name>
+        <role/>
+        <script/>
+        <script_result_type/>
+        <short_description/>
+        <sys_class_name>user_criteria</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-22 20:54:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>613aa4c2c3999750fff2df0d050131b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reimbursement Requesters</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>user_criteria_613aa4c2c3999750fff2df0d050131b7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-22 20:54:40</sys_updated_on>
+        <user/>
+    </user_criteria>
+    <sys_translated_text action="delete_multiple" query="documentkey=613aa4c2c3999750fff2df0d050131b7"/>
+</record_update>

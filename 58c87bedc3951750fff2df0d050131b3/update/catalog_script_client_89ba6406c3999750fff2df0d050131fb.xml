@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="catalog_script_client">
+    <catalog_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_catalog>true</applies_catalog>
+        <applies_extended>false</applies_extended>
+        <applies_req_item>false</applies_req_item>
+        <applies_sc_task>false</applies_sc_task>
+        <applies_target_record>false</applies_target_record>
+        <applies_to>item</applies_to>
+        <cat_item display_value="Request Reimbursement">edb66c0ec3599750fff2df0d0501310b</cat_item>
+        <cat_variable>IO:6fd9e882c3999750fff2df0d050131a6</cat_variable>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Block Future Expense Date</name>
+        <order/>
+        <published_ref/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue == '') {
+        return;
+    }
+
+    g_form.hideFieldMsg('expense_date', true);
+
+    var expenseDate = new Date(newValue + 'T00:00:00'); // o t00... força o js para ler a data no fuso -03:00
+    var today = new Date();
+    today.setHours(0, 0, 0, 0); // para zerar a hora de hoje pr ameia noite, garantindo que hoje seja aceito e só amanha em diante seja bloqueado
+
+    if (expenseDate > today) {
+        g_form.clearValue('expense_date');
+        g_form.showFieldMsg('expense_date', 'Expense date cannot be in future.', 'error');
+    }
+}]]></script>
+        <sys_class_name>catalog_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-22 22:09:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>89ba6406c3999750fff2df0d050131fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Block Future Expense Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>catalog_script_client_89ba6406c3999750fff2df0d050131fb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-22 22:09:29</sys_updated_on>
+        <table/>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <va_supported>true</va_supported>
+        <variable_set/>
+        <view/>
+    </catalog_script_client>
+</record_update>
