@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_2336406_hr_rei_0.CurrencyConverterUtil</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>CurrencyConverterUtil</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var CurrencyConverterUtil = Class.create();
+CurrencyConverterUtil.prototype = {
+    initialize: function() {},
+
+    convertBrlToUsd: function(current) {
+        var amountBrl = parseFloat(current.getValue('amount_brl'));
+        if (!amountBrl || amountBrl <= 0) {
+            return;
+        }
+
+        var gr = new GlideRecord('x_2336406_hr_rei_0_reimbursement_request');
+        if (!gr.get(current.getUniqueValue())) {
+            return;
+        }
+
+        var apiKey = gs.getProperty('x_2336406_hr_rei_0.freecurrency_api_key');
+        if (!apiKey) {
+            this._setError(gr, 'API Key property not found.');
+            return;
+        }
+
+        try {
+            var rm = new sn_ws.RESTMessageV2('x_2336406_hr_rei_0.Free Currency API', 'Get BRL to USD');
+            rm.setStringParameterNoEscape('apikey', apiKey);
+
+            var res = rm.execute();
+            var status = res.getStatusCode();
+            var body = res.getBody();
+
+            if (status != 200) {
+                this._setError(gr, 'HTTP ' + status + ' - ' + body);
+                return;
+            }
+
+            var data = JSON.parse(body);
+            var rate = data.data.USD;
+
+            gr.setValue('exchange_rate', rate);
+            gr.setValue('amount_usd', (amountBrl * rate).toFixed(2));
+            gr.setValue('integration_status', 'success');
+            gr.setValue('integration_message', 'HTTP 200 - OK');
+            gr.setValue('last_integration_attempt', new GlideDateTime().getValue());
+            gr.setWorkflow(false);
+            gr.update();
+        } catch (ex) {
+            this._setError(gr, ex.getMessage());
+        }
+    },
+
+    _setError: function(gr, msg) {
+        var retries = parseInt(gr.getValue('integration_retries')) || 0;
+        gr.setValue('integration_retries', retries + 1);
+        gr.setValue('integration_status', 'error');
+        gr.setValue('integration_message', msg);
+        gr.setValue('last_integration_attempt', new GlideDateTime().getValue());
+        gr.setWorkflow(false);
+        gr.update();
+    },
+
+    type: 'CurrencyConverterUtil'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-23 16:42:13</sys_created_on>
+        <sys_id>e2e43cdac3191b50fff2df0d05013124</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>CurrencyConverterUtil</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sys_script_include_e2e43cdac3191b50fff2df0d05013124</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-23 16:54:49</sys_updated_on>
+    </sys_script_include>
+</record_update>

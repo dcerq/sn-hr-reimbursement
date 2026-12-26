@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_headers">
+    <sys_rest_message_fn_headers action="DELETE">
+        <name>apikey</name>
+        <rest_message_function display_value="Get BRL to USD">9daf9c16c3951b50fff2df0d05013119</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_headers</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 16:55:40</sys_created_on>
+        <sys_id>31e9d857c319df50fff2df0d050131c6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>apikey</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sys_rest_message_fn_headers_31e9d857c319df50fff2df0d050131c6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 16:55:40</sys_updated_on>
+        <value>${apikey}</value>
+    </sys_rest_message_fn_headers>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</application>
+        <file_path/>
+        <instance_id>11537b2bebb857d43a48f459bad0cd98</instance_id>
+        <instance_name>dev504100</instance_name>
+        <name>sys_rest_message_fn_headers_31e9d857c319df50fff2df0d050131c6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_headers"><sys_rest_message_fn_headers action="INSERT_OR_UPDATE"><name>apikey</name><rest_message_function display_value="Get BRL to USD">9daf9c16c3951b50fff2df0d05013119</rest_message_function><sys_class_name>sys_rest_message_fn_headers</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 16:55:40</sys_created_on><sys_id>31e9d857c319df50fff2df0d050131c6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>apikey</sys_name><sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package><sys_policy/><sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope><sys_update_name>sys_rest_message_fn_headers_31e9d857c319df50fff2df0d050131c6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 16:55:40</sys_updated_on><value>${apikey}</value></sys_rest_message_fn_headers></record_update>]]></payload>
+        <payload_hash>-58217444</payload_hash>
+        <record_name>apikey</record_name>
+        <reverted_from/>
+        <source>ed245835c3991750fff2df0d0501315a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 16:55:40</sys_created_on>
+        <sys_id>26f91c57c319df50fff2df0d0501314f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b3478dec0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 16:55:40</sys_updated_on>
+        <type>HTTP Headers</type>
+        <update_guid>e2f91c57af19df508ed3d1abccb4fe4e</update_guid>
+        <update_guid_history>e2f91c57af19df508ed3d1abccb4fe4e:-58217444</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 16:57:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_fn_headers">sys_rest_message_fn_headers</sys_db_object>
+        <sys_id>05b4d5343e0940cd802f4ad53c73a429</sys_id>
+        <sys_metadata>31e9d857c319df50fff2df0d050131c6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>apikey</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_parent display_value="Get BRL to USD">9daf9c16c3951b50fff2df0d05013119</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_scope_delete display_value="">08bd76e9515a44c8809ef480f129ff61</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_headers_31e9d857c319df50fff2df0d050131c6</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_headers_31e9d857c319df50fff2df0d050131c6">26f91c57c319df50fff2df0d0501314f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 16:57:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
