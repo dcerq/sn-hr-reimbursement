@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups">
+    <sys_report_users_groups action="DELETE">
+        <group_id/>
+        <report_id display_value="">18b7b15fc3911390fff2df0d0501312c</report_id>
+        <sys_class_name>sys_report_users_groups</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 23:45:07</sys_created_on>
+        <sys_id>d8b7b15fc3911390fff2df0d0501312d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>18b7b15fc3911390fff2df0d0501312c</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sys_report_users_groups_d8b7b15fc3911390fff2df0d0501312d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 23:45:07</sys_updated_on>
+        <user_id display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user_id>
+    </sys_report_users_groups>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</application>
+        <file_path/>
+        <instance_id>11537b2bebb857d43a48f459bad0cd98</instance_id>
+        <instance_name>dev504100</instance_name>
+        <name>sys_report_users_groups_d8b7b15fc3911390fff2df0d0501312d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups"><sys_report_users_groups action="INSERT_OR_UPDATE"><group_id/><report_id display_value="">18b7b15fc3911390fff2df0d0501312c</report_id><sys_class_name>sys_report_users_groups</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 23:45:07</sys_created_on><sys_id>d8b7b15fc3911390fff2df0d0501312d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>18b7b15fc3911390fff2df0d0501312c</sys_name><sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package><sys_policy/><sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope><sys_update_name>sys_report_users_groups_d8b7b15fc3911390fff2df0d0501312d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 23:45:07</sys_updated_on><user_id display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user_id></sys_report_users_groups></record_update>]]></payload>
+        <payload_hash>-1125280551</payload_hash>
+        <record_name>18b7b15fc3911390fff2df0d0501312c</record_name>
+        <reverted_from/>
+        <source>ed245835c3991750fff2df0d0501315a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 23:45:07</sys_created_on>
+        <sys_id>18b7b15fc3911390fff2df0d05013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b4be6a150000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 23:45:07</sys_updated_on>
+        <type>Report Users and Groups</type>
+        <update_guid>d4b7b15f43911390eb84cb8adc47c530</update_guid>
+        <update_guid_history>d4b7b15f43911390eb84cb8adc47c530:-1125280551</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 00:43:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_report_users_groups">sys_report_users_groups</sys_db_object>
+        <sys_id>0812a3ddcd3441c48fd348b687125f71</sys_id>
+        <sys_metadata>d8b7b15fc3911390fff2df0d0501312d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>18b7b15fc3911390fff2df0d0501312c</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_scope_delete display_value="">08bd76e9515a44c8809ef480f129ff61</sys_scope_delete>
+        <sys_update_name>sys_report_users_groups_d8b7b15fc3911390fff2df0d0501312d</sys_update_name>
+        <sys_update_version display_value="sys_report_users_groups_d8b7b15fc3911390fff2df0d0501312d">18b7b15fc3911390fff2df0d05013131</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 00:43:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

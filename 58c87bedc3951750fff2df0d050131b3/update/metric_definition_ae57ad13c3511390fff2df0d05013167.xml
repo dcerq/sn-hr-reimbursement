@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="metric_definition">
+    <metric_definition action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Tracks the duration a reimbursement request spends in each State value (Awaiting Approval, Awaiting Payment, Closed, Rejected) to monitor workflow efficiency and stage bottlenecks.</description>
+        <field>state</field>
+        <name>Reimbursement State Duration</name>
+        <number>MTRC0010003</number>
+        <order>100</order>
+        <script/>
+        <sys_class_name>metric_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 23:02:26</sys_created_on>
+        <sys_id>ae57ad13c3511390fff2df0d05013167</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reimbursement State Duration</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>metric_definition_ae57ad13c3511390fff2df0d05013167</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 23:02:26</sys_updated_on>
+        <table>x_2336406_hr_rei_0_reimbursement_request</table>
+        <timeline>false</timeline>
+        <type>field_value_duration</type>
+    </metric_definition>
+</record_update>
