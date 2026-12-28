@@ -5,7 +5,7 @@
         <active>true</active>
         <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
-        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=6088000,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=441312000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>29000</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
@@ -16,14 +16,14 @@
         <flow_priority>MEDIUM</flow_priority>
         <generation_source/>
         <internal_name>hr_reimbursement_lifecycl</internal_name>
-        <label_cache>[{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"2108f843-26b9-4545-975d-9c9e4f1f3522":["approval_conditions"]}},{"name":"undefined","label":" - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification","usedInstances":{"a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb":[null]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Reimbursement Request Record","reference":"x_2336406_hr_rei_0_reimbursement_request","reference_display":"Reimbursement Request","type":"reference","base_type":"reference","usedInstances":{"a0934838-82b0-40c8-8bb0-c499e9714208":["record"],"74dae23f-1d53-4470-bb4f-457a4d947ca0":["record"],"c7ceca7c-c8f7-4939-a68a-76edbe0f1be2":["record"],"4e087077-09f8-4aef-9f80-11b75fd8041f":["record"],"13299365-c273-45c1-bdb4-6a26e403126f":["record"],"2108f843-26b9-4545-975d-9c9e4f1f3522":["record"],"4d120f43-8119-4634-afbc-8be356f9c738":["record"],"33b0e7ea-9218-44d9-8265-ea795baeea84":["record"],"bc54fe81-db30-4477-819d-e0bc1af0099b":["record"],"b66033c2-9b19-4ae4-b896-c70469535d38":["record"],"a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb":[null,"conditions"],"782c1329-81fb-4923-ab57-7e96a670c9ba":["record"]},"attributes":{}},{"name":"Created_1.current.opened_by","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_2336406_hr_rei_0_reimbursement_request","column_name":"opened_by","usedInstances":{}},{"name":"Created_1.current.opened_by.manager.manager.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"2108f843-26b9-4545-975d-9c9e4f1f3522.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"7e9848dc-d988-433c-bf92-765782e1721e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.category.resolver_group","label":"Trigger - Record Created➛Reimbursement Request Record➛Category➛Resolver Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_2336406_hr_rei_0_reimbursement_category","column_name":"resolver_group","usedInstances":{"4e087077-09f8-4aef-9f80-11b75fd8041f":["assignment_group"]}},{"name":"33b0e7ea-9218-44d9-8265-ea795baeea84.email","label":"4 - Send Email➛email","reference":"sys_email","reference_display":"Email","type":"reference","base_type":"reference","usedInstances":{"74dae23f-1d53-4470-bb4f-457a4d947ca0":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Reimbursement Request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_2336406_hr_rei_0_reimbursement_request","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"9f5aa0ff-be9f-4dcb-9ae0-0a2345c7e226":[null]}},{"name":"Created_1.current.requester.manager.manager.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Requester➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"9f5aa0ff-be9f-4dcb-9ae0-0a2345c7e226.Records","label":"8 - Look Up Records➛Approval Records","reference":"sysapproval_approver","reference_display":"Approval","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <label_cache>[{"name":"9f5aa0ff-be9f-4dcb-9ae0-0a2345c7e226.Records","label":"8 - Look Up Records➛Approval Records","reference":"sysapproval_approver","reference_display":"Approval","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.requester.manager.manager.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Requester➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Reimbursement Request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_2336406_hr_rei_0_reimbursement_request","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"9f5aa0ff-be9f-4dcb-9ae0-0a2345c7e226":[null]}},{"name":"33b0e7ea-9218-44d9-8265-ea795baeea84.email","label":"4 - Send Email➛email","reference":"sys_email","reference_display":"Email","type":"reference","base_type":"reference","usedInstances":{"74dae23f-1d53-4470-bb4f-457a4d947ca0":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.category.resolver_group","label":"Trigger - Record Created➛Reimbursement Request Record➛Category➛Resolver Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_2336406_hr_rei_0_reimbursement_category","column_name":"resolver_group","usedInstances":{"4e087077-09f8-4aef-9f80-11b75fd8041f":["assignment_group"]}},{"name":"2108f843-26b9-4545-975d-9c9e4f1f3522.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"7e9848dc-d988-433c-bf92-765782e1721e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.opened_by.manager.manager.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"Created_1.current.opened_by","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_2336406_hr_rei_0_reimbursement_request","column_name":"opened_by","usedInstances":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Reimbursement Request Record","reference":"x_2336406_hr_rei_0_reimbursement_request","reference_display":"Reimbursement Request","type":"reference","base_type":"reference","usedInstances":{"a0934838-82b0-40c8-8bb0-c499e9714208":["record"],"74dae23f-1d53-4470-bb4f-457a4d947ca0":["record"],"c7ceca7c-c8f7-4939-a68a-76edbe0f1be2":["record"],"4e087077-09f8-4aef-9f80-11b75fd8041f":["record"],"13299365-c273-45c1-bdb4-6a26e403126f":["record"],"2108f843-26b9-4545-975d-9c9e4f1f3522":["record"],"4d120f43-8119-4634-afbc-8be356f9c738":["record"],"33b0e7ea-9218-44d9-8265-ea795baeea84":["record"],"bc54fe81-db30-4477-819d-e0bc1af0099b":["record"],"b66033c2-9b19-4ae4-b896-c70469535d38":["record"],"a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb":[null,"conditions"],"782c1329-81fb-4923-ab57-7e96a670c9ba":["record"]},"attributes":{}},{"name":"undefined","label":" - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification","usedInstances":{"a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb":[null]},"attributes":{}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"Created_1.current.requester.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Requester➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"2108f843-26b9-4545-975d-9c9e4f1f3522":["approval_conditions"]}}]</label_cache>
         <master_snapshot>5aa425cec311d750fff2df0d05013183</master_snapshot>
         <master_snapshot_digest/>
-        <name>HR Reimbursement Lifecycl</name>
+        <name>HR Reimbursement Lifecycle</name>
         <natlang/>
         <outputs/>
         <pre_compiled>false</pre_compiled>
-        <remote_trigger_id>c7017dc6c391d750fff2df0d05013153</remote_trigger_id>
+        <remote_trigger_id>724d6b6fc35d9390fff2df0d050131ef</remote_trigger_id>
         <run_as>system</run_as>
         <run_with_roles/>
         <sc_callable>false</sc_callable>
@@ -37,19 +37,19 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f7c91586c31d9750fff2df0d050131bf</sys_id>
-        <sys_mod_count>73</sys_mod_count>
-        <sys_name>HR Reimbursement Lifecycl</sys_name>
+        <sys_mod_count>80</sys_mod_count>
+        <sys_name>HR Reimbursement Lifecycle</sys_name>
         <sys_overrides/>
         <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name>sys_hub_flow_f7c91586c31d9750fff2df0d050131bf</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:41</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:25</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record>e301bdc6c391d750fff2df0d05013107</version_record>
+        <version_record>1b4dab6fc35d9390fff2df0d05013183</version_record>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=f7c91586c31d9750fff2df0d050131bf"/>
     <sys_variable_value action="delete_multiple" query="document_key=f7c91586c31d9750fff2df0d050131bf"/>
@@ -69,15 +69,15 @@
         <run_when_user_setting>any</run_when_user_setting>
         <sys_class_name>sys_flow_record_trigger</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-23 02:03:41</sys_created_on>
+        <sys_created_on>2026-12-28 02:57:25</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
-        <sys_id>c7017dc6c391d750fff2df0d05013153</sys_id>
+        <sys_id>724d6b6fc35d9390fff2df0d050131ef</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_overrides/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:41</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:25</sys_updated_on>
         <table>x_2336406_hr_rei_0_reimbursement_request</table>
         <trigger_definition/>
     </sys_flow_record_trigger>
@@ -88,14 +88,14 @@
         <identifier_type>flow</identifier_type>
         <runner>FDTriggerRunner</runner>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-23 02:03:41</sys_created_on>
-        <sys_id>c3017dc6c391d750fff2df0d05013154</sys_id>
+        <sys_created_on>2026-12-28 02:57:25</sys_created_on>
+        <sys_id>b64d6b6fc35d9390fff2df0d050131f0</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:41</sys_updated_on>
-        <trigger display_value="">c7017dc6c391d750fff2df0d05013153</trigger>
+        <sys_updated_on>2026-12-28 02:57:25</sys_updated_on>
+        <trigger display_value="">724d6b6fc35d9390fff2df0d050131ef</trigger>
     </sys_trigger_runner_mapping>
-    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f7c91586c31d9750fff2df0d050131bf^sys_idNOT INc3017dc6c391d750fff2df0d05013154"/>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f7c91586c31d9750fff2df0d050131bf^sys_idNOT INb64d6b6fc35d9390fff2df0d050131f0"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=f7c91586c31d9750fff2df0d050131bf"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=f7c91586c31d9750fff2df0d050131bf^sys_idNOT INbfc9194ac3dd9750fff2df0d050131c0"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -151,7 +151,7 @@
         <label>Record</label>
         <mandatory>true</mandatory>
         <max_length>200</max_length>
-        <model display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</model>
+        <model display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</model>
         <model_id>f7c91586c31d9750fff2df0d050131bf</model_id>
         <model_table>sys_hub_flow</model_table>
         <name>var__m_sys_hub_flow_input_f7c91586c31d9750fff2df0d050131bf</name>
@@ -236,7 +236,7 @@
         <label>Table Name</label>
         <mandatory>false</mandatory>
         <max_length>200</max_length>
-        <model display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</model>
+        <model display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</model>
         <model_id>f7c91586c31d9750fff2df0d050131bf</model_id>
         <model_table>sys_hub_flow</model_table>
         <name>var__m_sys_hub_flow_input_f7c91586c31d9750fff2df0d050131bf</name>
@@ -287,7 +287,7 @@
     <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
         <comment>Inicia o ciclo de vida sempre que uma nova solicitacao de reembolso e criada.</comment>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <name>Created</name>
         <published_version/>
@@ -313,7 +313,7 @@
         <comment>Dispara e-mail de reprovacao ao solicitante contendo o motivo registrado (H05).</comment>
         <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <order>10</order>
         <parent_ui_id>e47839f5-c9b3-48c4-a30c-27cb49087dcb</parent_ui_id>
@@ -321,13 +321,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 00:56:48</sys_created_on>
         <sys_id>1fb1a90ac311d750fff2df0d05013119</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:05:20</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>b66033c2-9b19-4ae4-b896-c70469535d38</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/9WVXW/TMBSG/8rk66ayk6ZJe4c2TUKCIW3ADZosxz5ejZwPHGesVPvvHCdZ1+4LNhgSN5Fycuzz+j3nib9siFFkSWYsV2qhGdWMMcpoymKWQw6FzOYZJDmZkEqUgJlV7Y02UnhTVxi9FLYLYQUpsDQHmeA+WUq11rHSVNGUsoRRiqnKtI0V68/jilMwZdG5Fkqo/MEpfAXpQWGeXBmrHFRk+eV8QhrhsLAHR5abO59+V7kVBVhMPdmX/vCB/LoJUQcasJCEMfRu3ON0J147FWQlEwJXHiqF6pda2BYmpBSVEr52a7L0rsOAA6E+VHa9zViZyuN+JOReteYHFk3iyU7dJWnXLVyiORxKYSwXcpS4zeGjpffPpo+EF2dYWvrOwVBHrmojoR28U6BFZ/3hbmxI+ND0e/RLvCjsU0pkbbuyOhmMFFr3LeTagFW8rni/hmyL3XQeI12L4qEJpgUbBo/02ar+vjX42FS9vaNftpbCbt/0GQgnV8ehUuhhUDAhwntnis6HA21IZz7e7+Vet5ckFA5y+tSHetyC56N8jh0VXNeuFKFzvRLMANtPMC9F05jqgjeuvjS9crSnnF5YfJlqW3/HfVpzUU0H96Zht+kxxo/68GfhTHD7PW6Di4OmT5X51sHbfsoXDLIkzqPFPJbRDJI0KlSSRIwVEkAAwsbI9SQ06tCKth1bMgwL/9YF60jfidFzPhw/VOS9e2GxdKbxb1DeJYxOX09ufhDqKczinR+EA4lg7PwaNptDnP4wGGwqO4fO+uvr+/+D55P/a0l229FR012NI+2qll3fRKPu8H40fjl4e3RLPHua+DHyEuQfofvvE30X3leh9BEe993eZ2/f73/ClmI0SxZURlmcJtGMShEVuSoiUcQ6nc3m+bx4Xbbyp6+w+HZud/a85euKx0kyn9E5XznuwHAanrd3K77hUVv/6yv4Ju15HP6G/BsOP/bT9/BxRhTvxd7trj04GT6MIMbPBHGY4Ac4zOl/xOH2DvxTEPe83udwz+1/gqEsikIXsIjwSsMrLoM8ymORRZBSmeg4oTTTL8DwMfjOfwLF6FHW+woAAA==</values>
+        <values>H4sIAAAAAAAA/8WV207cMBCGXwXlerOyk80mu3dVERJSCxKl3FTIcuwx68o54DjAFvHuHWezh3BYEEX0JpIn4zn8M5/86z7QMpgHE5pJOVOUKEopoSShEc0gg1yk0xTiLBgFJS8APcvKaaUFd7oq0XrDTevNEhKgSQYixjhpQpRSkVREkoTQmBKCrlI3teHLi/7GGegib20DBZTu4Ax+g3Ag0U8stJEWymD+63IU1NxiYgc2mN8/+uWWNTDDczBdOAX4RwBGeGtL67snw56e79RnQ6vdyVNZ6euKRwHcOSgllj9X3DQwCgpeSu4quwzmzrZosMDlaWmWG4+FLh3GC7zvXaP/YPA4Gu3EnwfNsoEbVIdBwbVhXPSlbHxYr+nTHsSi0gJO6+7YZXE8N/uCisq0RXmy6p0r1Y2DKQ1Gsqpk3R0/RVC8NW49RbS0DdYBte/fd7RqV/1YVLebmRzpslOqb91UgpvNiTtndd46aPyIW33+VOjBKOaBT+ETd67fnlmABhzrC2U4Bs5UZQvu5e5yogeYbu9Ywetal1esttWN7mpEIYrxlcHDWJnqFuM0+qocr3Qa+2jjI7QfduYLbrXX9TuGwcu+pp+lvm7huFvBGYU0jrJwNo1EOIE4CXMZxyGluQDggIjQ4KGbJ7tuvSRBp3CvJVs16+OzbifRtRFW1+4LFnMDvYIPozXEct/GRzsQWxC4uzv43t9/xQX1A6dj0VrU0T08PGX23XQeVqLtOD8+3PD5erVbtvtyH5ffMyn76EzLLZV0P5W95T1YvkDgXuoeA/aZJA3lGVIzHMynUCEpSeMZEWEaJXE4IYKHeSbzkOeRSiaTaTbNP5KKbP87EG3Xaifmlow7FsXxdEKmbGGZBc2I/25fLjxhY417/YFbu72PoHNf3MHJqri3Nja4/EKjPUMDW49Q9GEIZeT/INRX9O8MDeQZIjSYzKcQJPI8VznMQnxH8F1JIQuziKchJETEKooJSdWrBL3EzeVfJMnRKBQKAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=1fb1a90ac311d750fff2df0d05013119"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -337,7 +337,7 @@
         <comment>Move o status para Awaiting Payment (H06) e direciona o registro para o grupo resolvedor da categoria escolhida (H04).</comment>
         <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <order>3</order>
         <parent_ui_id>7e9848dc-d988-433c-bf92-765782e1721e</parent_ui_id>
@@ -345,23 +345,23 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 00:28:35</sys_created_on>
         <sys_id>314bd10ec3dd9750fff2df0d050131ef</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:05:20</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>4e087077-09f8-4aef-9f80-11b75fd8041f</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+VVXWviQBT9KzLPEhJjpfVtUYSFbgt26Uu3GyYzVx2YfHQ+rK743/cmM4nBSmuh+yDrg3C/Zs453uM87YjgZEyGwMPoJhqxOIrjQRgOrodROorTaMBjChCRPslpBtipgBWKY7ym0laJ3W6igBrgSRQwqxTkZr/HOhe6lHT76Nsww1ZCcqyT8dNzn5RU4YkGFBnvjkrnQpI0BYmt8wbTMUazLauYF8xmiCsRTfLWT059pfd9ihUcquBEYZ/AxkDOAYEsqNTQJxnNOTWF2pKxURYTSJrf53LbdqxEbhzRjG60+IM3D8OqbwHIjHkR2jDxArn0YkoNfcCTmbGq1asQDLTThMOCWmkm3ZxruC+NKHI3Ymgqm+lC2iy/c4qQ9oDO72E1goCy4lkhd7QWD6vidd6AnIm8lsRTlAWjso2oMUqk1lRwdgQk1BpntCxFvkxKVaxFPYxQsmApMQgWsnjFO7VY5gFlFe4AVaXBDPPTOv1IlahI/MBjcHjfJ3qrJ5JqfaCCGiYvtkLiiHkKSa1CLUFSb0I1zJQozTe8ag0e+L7vlz69em/D2M1hoTpnHhZ/kwzieDQMR8lKJQpEElbfWWqVdkooeLGgzVsvzLttvXnb9jmDnAG/McjPei1O0/EeeZO77c727lzBO+TqyxxyfUkO8TQu3iIfGSMcvPvX29mk2gu6Ywpt8Cn4ZcMw5oPfiAjh1pSXqrCly594MAKG8RJXJ1CgC7kG5QZOPST/4IbP+e4MdRrfzQRIrk/I1ZgOMqRmIHHyHRnPF3uPvtg+T1/mvmgU1p8L8uB/80o9/wVQk8zfnAkAAA==</values>
+        <values>H4sIAAAAAAAA/+1VW2vbMBT+K8HPxviShjZvoyGwh7WQjb50nZClk0QgW64uabKQ/74jW07TLutCyRiD+cFwjs7l+44+SffbSPBoHA2Bp9lVNmJFVhR5muaXw6wcFWWW84ICZFEc1bQCjNTAlOZor6h03rHdXmugFjjJEua0htrudrjOhWkk3dyFMPSwpZAc16Px/UMcNVRjRQs6Gm9fLdlNA0TSEiQmThRzFRYdfJxgjVPR9tmzHu5r+L4H2jxUJ8I7ccnjydI4grWFmgO2m1NpII4qWnNqld5EY6sdOpA1v63lZh+xFLXtmFZ0bcR3rD9MfdwckBoLU9ibJEyoH44SDG4bK1TdeSwtZT85JV1V33QU/GxhTp20B7N1ButB4yF7EB3C+eelepr1/aaibtkFtFIxKvcWtVaL0lkwfjtAQjuUijaNqBek0Wol2mSEUiULiUYyl+oJexqxqBPKPO4EB0STKfonrfuOauFJfMIymLxryZNH5/t2NAJg0nJuCZN2ozDUMC0a+wELryDA3MVBruXFWwJgV8/7fVDzWbJrkhfFaJiOyFITDYKk/l+VTpuOt4ZHB8b+rOLZYdhgtg97n7S/eHCDmw7cqcReJP+CaBD3C1/Q9sXZtH35l7QdEP1j4v6dpNP8zTvtYKdbFZsDORuL1+9Xl6YFz79R48G1BBdauabzH7mkE4b2Avc80WCUXIHuEo5d3n+gwztPDFSIy8KgQxafPLu+wFSA5ObIMPsjExqQVWiwfxLOdm6yUdp+/1+GM74MDz8AYdP9r8oIAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=314bd10ec3dd9750fff2df0d050131ef"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
         <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
         <attributes/>
-        <comment>Solicita aprovacao ao gestor direto (opened_by.manager) do usuario solicitante (H02)</comment>
+        <comment>Solicita aprovacao ao gestor direto (requester.manager) do usuario solicitante (H02)</comment>
         <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <order>1</order>
         <parent_ui_id/>
@@ -369,13 +369,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 00:23:46</sys_created_on>
         <sys_id>9f2a1546c3dd9750fff2df0d05013154</sys_id>
-        <sys_mod_count>11</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:05:20</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>2108f843-26b9-4545-975d-9c9e4f1f3522</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1YXW/aPBT+K5WvKa9DIA3cVUWVNu1Dot1uShU5zgl4Mgmzk668iP++k9j5GLQMNnbRdTeRfD6c55w8jz9ytyYiIiNy4cc9GA57NHQodSn1B5z6LoTuhXfhMk5JhyRsARipgKcqwvEDk3lhWK+vFLAMosDp8lwpSLLNBv2R0EvJVp9tGFr4XMgI/WR0d98hS6ZwxgwUGa23XIdCkiwEiaGTCtM2xmy1LMZRyvMF4gpEZXxnM8fWc/ZmjB5MKuDQDoHHDJIIEEfMpIYOWbAkYlmqVmSUqRwNWHP0MZGrOmIukszUuWCPWvyPL3Z7RVwMWBi3PaiHge2PMcdjlrEbnJlnuarblQoO2rQkgpjlMrtq20zAx2Um0sSkZCyUVXYq80XywTSE1BO0PkeuEQQsizoL5Kas+GaefptUIK9FUnbElihTzmQ9YlmmRJhnBZw1AQllixdsuRTJLFiq9EGUyQhl0Z1JHHRjmX7Dd2oxS7qMF7i72FXWvUb7uDR/ZkoURbzHaTB50yF6pa8k07opBXsYfM0LJKYwW0JQdsG0oMjjSiyzS3zLA1jMm46le8j3cos3VDLTNWx/DHqu6/WpF8xVoEAEtHguwlxpU7+CrznobFcAk3bY2aQOO04VByCvVHFroW9VYjVRDoPS96MkyrSzD8ZhFeHsV4S1NJIwXHpCET59QYqwZb14SfxMDdD33AE+LmKXOj2H+uD5Ph9Sxn3PG/TdhkOIAGtgElnONM7d6OIEC/4BMCpqX1ocKCOL41mAlu4aP0wy26L6TWW0NO8dSfPnV37He01Ez8XtVpeNZafPf0YRxes+JQIX1DcFj7xe6A2pH51HMQ3P+747OGcc6Dl4zgAGkccHjvsHVESdfStz5D9B0liAbB+lKseumFqe40R1AKodUV1bWM/BtZIqh0/tIGX+1g5yOmn5lL4kbb2mYxXfSzZobSRf0lwlexQQzIUumfGsEloRxyniAJCVIt4alNuC2Ab/K3pw/+nh79dDf7CXaq3Dec1qniaRKBDrlirMygx6Al+AZ/oyWX26e+La3U0RIhrCVRepxGagNpv7XQX95mzHqe2AFtS3+FyC/llLrNaac55NauutOR1ap9Vc/1T3+hcmuddyj+F7uRYPG25FOTYI6d7+jTUlBvaUjKYkSROYks6UFFFBQa7SjBEIrnaUtvXGjHPFbLrTGja5EVvpMlLzOUTIzNL6gyUopWDtp/iHdkBHKvWNczgbm5bsNqm6RFU4TVfEzk53YwPKmf67Fe0db3CyHa//T3ynuDIF9aUCtzNc+06oyPvvtM7BelgWAAA=</values>
+        <values>H4sIAAAAAAAA/+1YW2+bMBT+KxXPaWZCoCRv1apKm3aR0m4vTYWMOSSeHMNs6JpF+e87BpPQpGVRl6nbtBckH5/Ld46/4ws3K4cnztg5C9MBjEYDEruEeISEPiOhB7F3Fpx5lBGn50i6ANRUwDKV4PiOitIIVqvXCmgBSeT2WakUyGK9xvmE61zQ5WerhhI25yLBeWd8c9tzcqrQYwHKGa92poplDpGgMQg0vMhYuUCnJ28u0MehaBvrSQN3F76JgePEeo+4EeKUwUN6DtwXIBPAaCkVGnrOgsqEFplaOuNClSjApJOPUiw3GnMuizrRBb3X/Du69wZGLwXMjNkibIaRLVBTm4wz+JgXPJO1pKCxaAqXiXIhP9QZmNJCSktRtEpbavQHuYFsQNQI06t59m3SxLvkskrOohUZo2IzokWheFwWoM1qgICqJgua51zOolxld7wyRiiL/kzgoJ+K7BvG1Hwm+5QZ3H0sEO1fovyiEn+mipsk3qMbNF5XyUdfSxO3TsMCjqqc64RRSzPF8+Icfd6BRbjuWaLGrHPp2Xala3dbnt5HA88LhiSI5ipSwCNivou4VLrOVsHXEnSxT91JW+1kslF7Hp+vDa6TajF7B+f0wHg/R0vmahjJ2rXlstvNZSs5hMwheRkyW0R/GZt/RmQYBp6Pn7PUI+7AJSEEYchGhLIwCPyht11kjIeIqUCCUo2+t5Q+4i57hRWTs4aRB4BrDM8tOuwLi+5J2JalugllGTo4GkPd4C+laMmvd2pTS97trs7v4bIJ90ly3NfemNUPBnEwImFymqQkPh2Gnn9KGZBTCFwf/CRgvuv9Mv+J27XpJeEjREo5iPbNo5nYb4PWzPPa4dKEerBJH4B3ryUuLeCnErENUQ13tu3jNUVIyAt1xb97C2GdZIDW5v0lK5Xs4G4057pa0ic53NI4FpcPgN8Yv63x71J5N60OJnv/mfwHM3nod1IBHtm9WCYTbvDpFp/rPQ/0BL4AK/S5XH66eeRl2LeXbFB95ACdgVqvb/e5/4ventcn25tMKUA3vXJAgTZvTWvXWTDbKdvbkTWy3TI81tPz5Zrl37yvs04epKPtuicllgOJ2v5HMnVqkFNnPHVkJmHq9KaO0YoMISoxaiC4zUQlW63rcamoNXdbw61tQpe60tRsDglSqpI+kNQ8t/Jj/qC5sgFOLhD1q2veOmd+XrPNX56ytn+0jM3DocmkrhtvnzL+0U6Z4f+22XkaRJvrNB4quAE9u5dufwCsNGklbxQAAA==</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=9f2a1546c3dd9750fff2df0d05013154"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -385,7 +385,7 @@
         <comment>Notifica o solicitante por e-mail assim que o reembolso e pago e encerrado (H11).</comment>
         <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <order>6</order>
         <parent_ui_id>7e9848dc-d988-433c-bf92-765782e1721e</parent_ui_id>
@@ -393,13 +393,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 00:51:17</sys_created_on>
         <sys_id>ae70e186c311d750fff2df0d0501310a</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:05:20</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>13299365-c273-45c1-bdb4-6a26e403126f</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/9WW207jMBCGXwXluqniJG1S7lZUSEgsSIXlBqHIscfUknPAcQrdinffcZK2KZTjLkh7U8nj0z//zBf3euVI7hw6IY85nwjiCUKIR7wR8UkMMaQsGkfgx87AyWkGuFIDKzTH8YKq2gZWqyMN1ABPyJDVWkNuHh9xnsuqVHR51S3DCJtLxXHeOby+GTgl1XiiAe0crp5MvVeSoikoXDpba3qq0SxLO+YFqzPUlch18LTbOe1mDk6mOIObrBwycODBQM4BdQiqKhg4Gc05NYVebiKYND/P1TYwl7lpE83oQyV/482Bb9cJwMxYZ8JmmHQGtWExpYZeGF0zU+uNX4VkULWecBC0VuaoH2sXnJdGFnm7xdBUrXcXqs7ys9YRZ3NArx51hSKgtIla5Xg5ZiEu5sX9bC3yWOaNJV2KqmBUbUbUGC3T2lg5K6eWl/vcbsP7/QYFzcKMlqXMb5NSFwvZ3Ifqs+GtwsFQqOIeZVbyNh9SZlMdYiXo8Bjj0yZ8RbW0ef/EY3CzvfNXLu9qOLF9xIkXBROPuZE/CtzQY9RNY566NPXFKAzH8TglzuPAqZbVkaJVtXUMS5Xc1Tbh1r/OqaQxu3E6aRrObmZaluYHyltA58/joGMrJq81cuBv+7Z35pavh8QPgnHojZO5TjTIxLO/WVrrqnVPA6ZamefIzfrLDmabZR/j8B3y1xxeNt23P50OxWex0/7eg7N2ogPR/yCIbQfv4TD2/iMOu7T+HsQdr3c53HH7WzBkaZqKFCYuSRlzwwhiN/Zp5MLIY4HwA8+LxCcwfAu+8PXu7T1seWGkkIw2Rdzil9JAjEhIWYDnRCNPCOFz4XFv5JGAQPgWdkeqqIB//PV7W/eaurNd4fvT6fDbQrBL36wX7+ALXoevZe0zjyBWGBa2gJBRqZK2mV4g8klu/5jOl5TsIEuFAGb/3ggJimPXJc2eL3lRxQVQzebH9iZbw5bPF/Du13Kn2kg+XvyM+X6NKzBJJz+xGCei0Bm1lWuUfNdHIZwQiAI/didjHz8KEIzclAeBS/AjAUABUfuat/nmD6TNi2X5CgAA</values>
+        <values>H4sIAAAAAAAA/8VW207jMBD9FZTnpoqTtEl5W4GQkHZB6rK8rJDl2GNqybngOIVu1X/fcZLegFLEIvalksfjmXPO+NT5vfSU8E69WKRCTCQJJCEkIMGIhCSFFDKejBMIU2/gFSwHzDTASyNwPWe6cYHl8swAsyAoGfLGGCjsaoX7QtWVZovbPg0jfKa0wH3v9PfdwKuYwYoWjHe6fLZlFxVQzTLQePC85E2ORU8uz7HGe9GuT0/XcJ/Ddz1wLfrqVLkgbjk8ZODBk4VCAHaTTNcw8HJWCGZLs9hEkLW4LvQ2MFOF7Zjm7KlWf7B+FLo8CUiN9ypslrRXaC1OqThcV1aVRRexLNNr5Urd5MVVR8FpC5I12u5o29RYDyqH2YGwpkFA8uesfJyu+12oomXXo9UlZ3qzYtYalTUWajeORt28Jk8X/v7qYEBDm5izqlLFPa1MOVdtP0SfD+81LoZSl48Is1b3xZBxR3WIorLhBcbP2/AtM8rx/oFl8LDr+atQDw1cusELEiTRJOB+Eo4iPw4487NUZD7LQjmK43E6zoi3ajWmD42j16nV60JbaVtdaXsfMLXmRlX2G4KZQ6/GatC7IiVv3bMo3F6rnZpbZzzRMIrGcTCmM0MNKBq43zxrTN1pZQCJ1falWaa7aSfTTdrHHHTjwJ1cdeDeS2zv8AGivYf2Yr2Fwk+zUBr8Hwv1iP7dQ3vy7FtobzJf4iCeZZnMYOKTjHM/TiD105AlPowCHskwCoJEHnXQMd/Eb1+vndekKK2SirN2ZFvnZCySIxIzHmGdZBRIKUMhAxGMAhIRiI855kyXNYgPG2Yz7s2Dc5zQ+uzVPqPXefbGMTt9et9Eb/um+1//yMtTL2qYuwlCzpSm3d054KVnHA776lDRPbMxKYG77wOpQAu8QbQ985XP2K7Qe6NAd2KLF77cvQA1WNoDpc5qVJYmZ07utudXGTeeEEiiMPUn4xCNC9HIz0QU+QSNDMAADfIZT9/dX17LYTcSCgAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=ae70e186c311d750fff2df0d0501310a"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -409,7 +409,7 @@
         <comment/>
         <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <order>9</order>
         <parent_ui_id>e47839f5-c9b3-48c4-a30c-27cb49087dcb</parent_ui_id>
@@ -417,13 +417,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 01:59:59</sys_created_on>
         <sys_id>b030b186c391d750fff2df0d05013118</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:05:20</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>782c1329-81fb-4923-ab57-7e96a670c9ba</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+VWXU/bMBT9K1GeQOqipC0dlKeJDsTEmFQmXiiz3Pim9eY4wXYKXdX/vuvYCV2LGEi8oOUhre+Xz7m+J8nNKuQsHIZ9YHFylAzSXtLrdeO4e9hPpoPeNOmyHgVIwk4oaQ4YqSAtFMP1gorKGlarEwXUACNJlFZKgTTrNfoZ16Wgy2sfhpZ0zgVDfzi8ue2EJVVY0YAKh6st10shCToFgaHjBtM2RrMs7ZoVaZUjLsIb44XPHHlPcD5CDyZZOEncCeHBgGSAQDIqNHTCnEpGTaGW4dCoCg1Imn2TYtlGzLk0jmhOHzT/jTv3YxuXATJLfRPaJfENcuZsRA29wsqpqVTbr4KnoF1PGGS0EuZk0+YCvpWGF9KlGDoVTXYhqlxeuo6EbYGN86g0goDS8rTIHa3sal7cjxuQp1zWLfEURZFS0a6oMYpPK2PhrEIQUPc4p2XJ5YyUqljwOhmh5NFM4CLKRHGPe2o+kxFNLe4Iu0qjU7SPavM1VdyS+IplMHndCfVSnwiq9SMV7CG5qywSR8xTIHUX6haQehJscqp4aT7hVgvwwNcdP/TTg+cmLD16HKiNmo+D/0C6vd6gHw/IXBEFnMT2nk8rpV0nFNxVoM2uFsabYcG4DXudQF4AvxHI93osnqbjNbJju9jMDS6dwyvk4M0UcvieFOJpvHuJ/EsYcffZR+/GJNVa0Bui0AZfBZMqjnus/0PBT6gZoBSoLqSzZ+yD2xzYrjRenf86zbyAWaOZUw6C6SeoNoKBHIEbII76lmi8M7j2zvbV8mbKSQZxfb0j/fwHbxhH0dks5u0RtrbnMnDMVIDAkBoVV0t9zgI39UHGSE2EHBIiiuIXqUriPnQi/4M08AvneCJ9jTPV5Eq4D85se9yX0p41dz9ifLMTcX9AOc8+FuFZsLcLpDtwd1c/moH5O2h/P1hNZICXApwz6ePwfOzRaZvwpUA7FZ+lUcu9xG61nkgf7ba/LIK2b4HrW+APm0Uu5BiPRdMFsHba1uv17R+jveQOzwoAAA==</values>
+        <values>H4sIAAAAAAAA/+1WXU/bMBT9K1GeQOqipCldKU/TGIhJA6lMvFBmufFN681xgu0Uuir/fdexUwpsjCGkadLykMTX9+Oce4+cXK5DzsJxOAAWJ/vJMEuTNO3HcX80SGbDdJb0WUoBkrAXSloAeirISsVwvaSitob1+r0CaoCRJMpqpUCapsF9xnUl6OrCu6ElW3DBcD8cX171wooqzGhAheP1gy2zqoAIOgOBgYdlVheYNDg5xBzPRdtFTzq4D+HbGrhmPjvh1ohbFk8S90K4NSAZYLmcCg29sKCSUVOqVTg2qkYDsmZnUqw2HgsujWNa0FvNv2P+QWz9ckBqme/CZkl8h7rmlDyDs8rwUjqLoTPRda4UdSFPHQXbW8hpLcxWb2uN+aCykC0IhzA/X5Q3k67eEZctO49WlBkVmxU1RvFZbUDbcYCAtikFrSou56RS5ZK3wQiliOYCF1EuyhusqflcRjSzuCNsEI2O0H7Ymi+o4pbEJ0yDwU1LnlzXtq6j4QGTlnNLmLSDQledKV6Zd5h4CR5m0/Nyne09JYBs/27eWznvJHtL+mk6HMRDslBEASexvRezWmnHW8F1Ddo8VvFk2y2YbNxeJu3PFlxw6sA9l9i94F8Q9eK+Z/Pa3ns1bY/+krY9on9M3L+TdNx/8kzbmnSrYr0lZ23w+J3WcZyywRcFX6HFiyKmupTOnrM3rjiwx6L+4/gXqh0KrGogcHV7z+bdJTjiIJj+SSM6ufsCZOkLbI7zV9N8Mozb6/+p/iqnuiPkbBbhQ/FZ21MRKAEVIAwkQsX5Sp+wwOk1yBlpYZMRIaIsv5G6Iu7bH/mHXmn86B9Mpc9xrLpYCTfBsW2G+3nYseb+W/TvKhH3Asrt7GISngc7j4H0h+7u8kdzMPeddneD9VQGeCkwtZLeD6dhB6VtwMcS7VR8kEatdhJbqplK7+3Kn5bBpm+B61vgR8si53KAY9F0CWyjraZprn4AOv2/yP0JAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=b030b186c391d750fff2df0d05013118"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -433,7 +433,7 @@
         <comment/>
         <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <order>8</order>
         <parent_ui_id>e47839f5-c9b3-48c4-a30c-27cb49087dcb</parent_ui_id>
@@ -441,13 +441,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 01:59:59</sys_created_on>
         <sys_id>b430b186c391d750fff2df0d05013117</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:05:20</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyt3MrEhgo0G2AJttLt0tQJBVzlyZVkkqaGP7vHYqUbdiKbaEOkGBv5nBIvpl5b0j52zLmNL6M6TSZ5tPpcDJOkn4/SUajPsFplvVHJEsyPIg7scQLBp4WZ4LB8AGL0o3Nk8FFoRWMkf/BNExTbgqBn74Grw/BBWbInAuqmYwvv33vxAXWsK+FNZfLnalTgQmcMQGudwHZDlD7VKyHqJrztk/by6LPfkJp6qAknZj9tExSBhhyLAzrxAssKbZKP60tmmF6I8XGMOfSwo6xc/5p+DOcO0mcX84gKsL83HqIQpK8Ob/GFt9aXRJb6uBK5ooTZnw+KMtxKezVts073BSWK+mX+LD9aiXKhfzs0xGvN6hrApbSAAhWuEAd8hBGfjtXj19qlDMuq5yESaEIlLEeYWs1z0rr8CxjJtgCNkILIAKX98jVnFeLAcuiey9g0M2FeoRDDb+XXUwc8C7kFXdnYL+uzF+x5i6KP2Gbikw5F8AQ5EtoVKmrVD4gIkpTTWgsjd8rXnUcJa8ENmYTOaQc/Sgdbp+HEDHySXNLiOaF/QBbPLAQ3KpTa2N4kILTDeWIkpQ7FKZZIH+XsANdLq+AOZZRlHZJqSHJdrX6x1gweQfN/mUE5vdl9Ft7tRTe8ahr4V1th92UiiDBPdunpg2CBNOzSXCQJO9JhHD429Nge1X5FByRVkoPkoxu+GSUtsjncktb+wppzfMTINQ8v3HMjLKnl1AFmuecCdp008zcxM5N0/t/3jRvkuQAiCJfPS4Fl9WzAYC+FvuHB6mXpTs8q+i1da84GzZkXwM4sip6bq2EE+DUSriFs6M7j6cBYt3vK8rs9vraGATQP5sA+r3zCGC5DnOdyIac1y9FV83a/9n5411/oODWgnTVJLBWZ6Ztz+yt9gXcb6XgbbL5mesXOHfmJ+ULiuy8ZguYw9JwHvL6RY+c3jO7Ob32oso+YvFf03xgHKoLVYX3Cs/T9OAXUrb1POU5WkDleAGvaM0IkMMgrBnKVSkpCu/nDZFcJXOujQ3O+43mCwP9yEiBMCM7Z1HlHa29W17Ex+OoU/kxj+pAwmkmgkCiKpBoHUi7sNs0rcEZH6fnblozzEVVDfg0KrbKybRW+oXGdaSQBxhxYlc7EVR6VlC/3/aaJNDY/o5gfRff2edvTYThbNDDo3E/TZMkTeg4mYzH6WSU5SM8HuQbjSJkJIFuCjvnQBXYHtXUqOuc7Pcf31LbNpoTUNUUvFbSfUb3xjZysKC+UQ3rOPDQUDKlBMNyp6PcwT3xxyzgD3wdvrmu8i7+dSr53W6mvakx16/1bij5X5L/KNlHR7EJS3qTlJKLyTgdXwxyOrqYUjy8wNNsOO5TRgb5OZ8C338BGKjjIscVAAA=</values>
+        <values>H4sIAAAAAAAA/9VY227bOBD9FUHPjiv5JjtvRQIDBXYboE37kqYERVIxd2lSJamkjuF/71CUbMf32C6avoXDuZyZOTOmcjcNOQ0vQzqIBtlg0O0nUdRuR1Gv1yY4TtN2j6RRijthI5R4zEDT4lQwOD5iUbizmRic51rBGfk/mIZryk0u8ORrpfW+UoEbMuKCaibDy7v7RphjDX4t2FxOV67sJGdI4JQJcHDrwgYfHYbGwZBfGK+n4ALURyS9a6WpwxI1QvbTMkkZhMqwMKwRjrGk2Co9mUs0w/RGioVgxKUFj6FT/mn4M7jvR04vY5AWYf5ufkRVlbyYjBQn7Ca3XEkv8UD9pRLFWH70Cbj6sgwXwtb1BUlhwB/LHWYHokKUfR6pp091wCGXZXrVpVAEWlKfsLWap4VlxvWCCTYGR2gMTeXyAbn+8dIYsIybDwIOzUyoJwhq+INsYuKAN6FEuDkE+XUp/oo1d1n8C25KYmRcQLeRL7pRhS6r8oiIKEx5obE03lc4K2uFfhQOpc+6yg/5EoGCIZrn9j0YPLIqlVmjZnV3J0UGC0oQJSl3Mc1man8rwAOdTq+g5ZZRFDdJoaGkdjb7biyIvIJm/zEC9+sDcJKv40bmajmnQ+ux0XhTkarheSGrhic+2/B0ougPjY/Vxdubnn3z4BPeMxQx3UkCuui3UdoiX7mlqVjn9tEMHXIm6IulfgC42vjGkS1IJ9vwVgTNXIyV7d7667f7m6QnAKLI15tLwWX54wpAz8Pb7k5qpPEKD8r2L+1yJ8OGrLMXB1YFz8dv2bKvNX8PAFkbfgZEwa1HuQF4vV9r9xV122ejbrv1OuoCce6mc/Tzqm0ocP2Gcq2r9Z+dPl7VB3YtGcSz+zn1r46LGb82ZsvFXJnN9quGc5lZ/uZ6C8HO/ELbMmyN3zndIzCt4iE/rOiJ0wdmF9FrLarsExb/b7qv2DWfoTK9k1978c4PgnTptcczNIY+8RyeoJoRoIJBWDOUqUJSVD0+F7Rxfcu4NrZSXt8hn5gttAwUjFxgRywotYO59jk2ywHZ1YYfsqBOr8JgAkgvKNML5um9rhhb9lHnjG+9U/bREHNRlh4+IvKl3jGtld6yk/Z0bUf7D1xYB4KKzwrq9I22ie8bN9serH/FF+mpW4cwnHZauJe04ziK4ogmUT9J4n4vzXo46WSLQUPISAJrETxnQAxwj2oi1F2N1leL341H/9sEdu67YeXiULy18bWS7lO0ldjAAYY+BzXg/SlV+yJVSjAsF/Ts/rGF8Vb+s1Lw29XaeNE/m5r2u37MC/5F8h8F++BI0WdRqx9TctFP4uSik9HexYDi7gUepN2kTRnpZMf/Pt//AuONpydlFAAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=b430b186c391d750fff2df0d05013117"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -457,7 +457,7 @@
         <comment>Notifica o solicitante por e-mail que o reembolso foi aprovado (H05)</comment>
         <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <order>4</order>
         <parent_ui_id>7e9848dc-d988-433c-bf92-765782e1721e</parent_ui_id>
@@ -465,13 +465,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 00:50:16</sys_created_on>
         <sys_id>ef30a946c311d750fff2df0d05013191</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:05:20</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>bc54fe81-db30-4477-819d-e0bc1af0099b</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/9WW207jMBCGXwXluqnspG1S7hAVEhILUmG5WaHIscfUknPAcThsxbvvOEnbFMpxF6S9qeTx6Z9/5ov7a+kp4e17IxELMZWUSEopoWRMAxpDDCmPJhEEsTfwcpYBrjTACyNwfMt07QLL5aEBZkEkdMhrYyC3j484L1RVavZw2S3DCF8oLXDe2/91NfBKZvBEC8bbXz6Zeq8kzVLQuHS+0vRUo30o3VgUvM5QV6JWwZNu56yb2Tue4QxucnLowIN7C7kA1CGZrmDgZSwXzBbmYR3BpMVZrjeBhcptm2jG7iv1G28OA7dOAmbGOxPWw6QzqA3LGbPs3Jqa29qs/SoUh6r1RIBktbaH/Vi74Ky0qsjbLZalerW70HWWn7aOeOsDevWoKxQBpUvUKcfLMQt5viju5iuRRypvLOlS1AVnej1i1hqV1tbJWXq1utjldhve7TdoaBZmrCxVfp2UprhVzX2oPhteaxwMpS7uUGalrvMh4y7VIVaCDY8wPmvCl8wol/cPPAY3uzt/5uqmhmPXR4KSKJwS7kfBOPRHhDM/jUXqszSQ49FoEk9S6j0OvOqhOtSsqjaOYamSm9ol3PrXOZU0ZjdOJ03Duc3cqNIeoLxb6Px5HHRsxfS1Rg6DTd/2ztzwdZ8EYTgZkUmyMIkBlRD3m6W1qVr3DGCqlX2O3Ly/bG++XvYxDt8hf8XhRdN9u9PpUHwWO+nv3TttJzoQgw+C2HbwDg5j8h9x2KX19yBueb3N4Zbb34IhT9NUpjD1acq5P4og9uOART6MCQ9lEBISyU9g+BZ8o9e7t/ew5YVVUnHWFHGDHyVcCEECHlIqojGRUgZCEkHGhLrQW9gdlM5OEB9//95WvuLudFv67oQ6ADcYbPM378U7/MLX8Wtp+8wziDWGW1dCyJjSSdtOLzD5JLd/zOdLSragZVICd39wpAItsO+SZs+XvKnyHJjhiyN3k6thS+gLgPdruVVtZB8vfkZ9v8YV2KSTnziQE1mYjLnKNUq+67MwmlKIwiD2p5MAPwsQjv1UhKFP8TMBwABh+5rX+eoP6d4U1vsKAAA=</values>
+        <values>H4sIAAAAAAAA/8VW207jMBD9FZTnprKTtkl5Q4uQkHZBYlleVshy7DG15FxwnAJb9d93nKSXcBeL2JdKHo9nzjnjU+f3KtAyOAwmMpVyrihRlFJCyZRGNIUUMpHMEojSYBQUPAfMtCBKK3G95KbxgdXqmwXuQDI6Fo21ULj1GvelrivDH676NIyIhTYS94PD39ejoOIWKzqwweHq0ZZ7qIAZnoHBg8elaHIsenB6jDXei3Zz+mID9zF83wPXsq/OtA/ilsdDRwHcOygkYDfFTQ2jIOeF5K60D9sIspbnhdkFFrpwHdOc39f6D9aPI5+nAKmJXoXtkvUKbcQptYDzyumy6CKOZ2ajXGmavDjrKHhtQfHGuD1tmxrrQeUxexDONghI/VyUdxebfie6aNn1aE0puNmuuHNWZ42D2o+j0ZfPydOFvz87GDDQJua8qnRxwypbLnXbD9Hn4xuDi7Ey5R3CrPVNMebCUx2jqHx8gvHjNnzFrfa8f2AZPOx7/ir0bQOnfvCSkiSeExEm0TQOJ0TwMEtlFvIsUtPJZJbOMhqsW43ZbePpdWr1urBW2lZX1t4HTK2F1ZU7QjBL6NVYj3pXpPS1exZHu2u1V3PnjHsWxfFsQmZsYZkFzYj/zbPG1p1WFpBY7Z6a5WI/7eBim/YxB116cAdnHbj3EhscfoFo76FBrLdQ9GkWSsn/sVCP6N89NJBnaKHBZL7EQSLLMpXBPKSZEOEkgTRMI56EMCUiVlFMSKLedNBbvpm8fr32XpOidFppwduR7ZxDiZBSkkjElMpkSpRSkVREkimhPvSWY44qLx7ID1tmO/Dtk/M2pc3ZsyGn55n21rF7fXrnxK87p/tn/8jbUz/UsPQzhJxrw7rb84KbHnF42VkvFR3YjSsFwn8hKA1G4h1i7ZmvfMj2hR6MAv2JLZ44c/8C1OBYD5R5szFV2px7udueX2XdyZxCEkdpOJ9FaF2Ip2Em4zikaGUADmiRz3j8rv8CaVvHmhQKAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=ef30a946c311d750fff2df0d05013191"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -481,7 +481,7 @@
         <comment>Aguarda o resolvedor de RH realizar o pagamento e mover o status para Closed no formulario (H10).</comment>
         <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <generation_source/>
         <order>5</order>
         <parent_ui_id>7e9848dc-d988-433c-bf92-765782e1721e</parent_ui_id>
@@ -489,13 +489,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 00:31:02</sys_created_on>
         <sys_id>fddb554ec3dd9750fff2df0d05013168</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:05:20</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>a0934838-82b0-40c8-8bb0-c499e9714208</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+2XXW+jOBSG/0rFdZy1wRDo3ShJtZW6UynJzl7MjpDxR2OJQMaYTrNV//sacAIJaabdSStV2ptIPv7gPa/PkwNfHx3JnEsHR5SHBKNwhFwIEQwCjxKUJF5AE5hw7AycjKy4Wak4zRUz43uSllXg8XGsONGcxWhIS6V4pp+ezDyTxTolmy92mYnQpUyZmXcuv34bOGuizImaK+fy8WDqpZJSkvDULJ1tNR1q1Jt1NWY5LVdGVyy3wRu7c2JnLq4nZsZsquSggcMfNM8YNzoESQs+cFYkY0TnauNcalWagMmZ3WbpZrdiKTPd5LkiD4X8xzzYc6t1gpvEqPVgN4ytP01YTIgmc3My1aXa2ZVLyovGEsYFKVM97saaBbdrLfOs2aJJkm5352m5yj43hji7AzrXURZGBF9XeVbKm7TEfJn/mG1FXsmsdsSmmOaUpLsR0VrJpNSVnEenlItjZjfh43YLmZrrj2vRcZGXqjZpNh3fzibxX58W49+ns3g2nS9m1+PFtNrBU14fvSLrtczu4rXK72Wt0OS7Gt6lZjAUaf7DJFbIu2xIaGXO0FwdGV6Z+KQOfyFKVg/9wxxjNlcq/8zk95Jf14UnBPJQEACEoAcwSgIQhdwHkPsE+y4O/MB1ngZOsSnGKSmK1mNzufH3srKocdx6G9fX06RZV2i1mSq51p+MvHtuHX0abGH0T1Y+aQu9c2YL5EPsel6AYRAvVay4jGH1u0pKVTTuKW5SLXSf0Vl32cVst+yV4P5c/hbcRV2vx9Ox7PZiN929F5+bCUuue5pcG2nRbWr+CLkh/EDk2rR+Hd09r/fJ3XNbFnFTv1Z0fep74emiMApx4gEvwT7AkRAghCEGmBNIfZeNMKL/Ac+fQnm6HYm2immeMVnlVXSgLLRpkX+XEHrM64N3MHvWRik6vI270o7JtdD1YjfHDrDQeedqlxjCj4TduRrmntn71O3Z/S50cRYGiQ9DwEUYAuyNQhAh1wVBQBhCmDIB37b5QXaqmkXnTVTLFc9LHYuU3HVIg328tv9Pr+PqBUq2XE2z+u/RKnpWoqUryfOUk+ywn5ly+u3KKrVo4Vf2s1NsfSCyztbQWqcPulnX63fhilISmvZEQORRDnCQUBAKKoDHE194fhImI/gGXYueruGoX6qsVKS+xZaoM3zMvUDHlqVJK+B5aZak+m4O4zf9gyxO/v84/RJOPbsPvu7aibdiamn2TcimqKrCMNynjCMy8pPqg40A7EYIkAi7IAr4iGMRBh6J3oCyEJ2sbtEv5YIuOStTfl7KXqBjS9m8FfC8NEtZW+j7gM06cUtYcDbCwt7LIF1lXXHHeOtk9SG5E3NOFF1eSZ5W92m/xJ6hsXst+yB2L+Z9upvrIo9xChAzr47YDVwQengERlGYQGxKL/H4Gbn79i+wSR5BtxQAAA==</values>
+        <values>H4sIAAAAAAAA/+2XXW+jOBSG/0rFdZy1sSHQu1GSaivtTqW0O3sxO0LGHBpLfGQMdJqt+t/XgEkgSTNRm+nsSnsTiWP7+D0fTw58frJkZF1azBfgcUa8CbExJth1qeAkDKkrQhwCs0ZWxlPQOxWIXEX6+YEnVW14epoq4CVEARmLSinIyudnvR7JYpXw9SezTVvEUiaRXrcuP38ZWSuutMcSlHX5tLNUrlcQJDyERB+c5aJKtdOL65n2cara7vSik7srv75DP0fGeyBro16q9ZCRBY8lZBHo22KeFDCyUp5FvMzV2rosVaUNOujoJkvWmx1LmZVtoCl/LOTf2j21630x6MiEScLmMTAJ6nKTSwE3q1LmWWspeZh0icuTKs0+thHUqYWYV0nZS21VaH+wqiXXIlqF8e0y/7bo7ruSWROcUZvkgiebJ16WSoZVCUVdjUreHcpOa/7tYF1imehSBo3ooMgr1cS7mE9vFrPgzw9301/ni2Axv71bXE/v5vUJSKBxnfLVSmb3wUrlD7JRqONNx/eJfhjHSf5NB1bI+2zMRZ2csa4CH19p+6wxf+JK1pf+rt3ow7XKPzL5tYLrplPimFDiuogQTBEjoYt8DxyEweHMsZnruLb13FQl+FrVCWnzazIZNMVog2oaSG8thJKr8oMW8wAmf8+jDiPnaGPybR/2fG5RegxsSl2G3WCpAgUywPVvGlaqaHOlQAdWlPt0LfrbLhabba9D7q4Wd/GxFXdqYIPDLwRqoBvYDHP2ceaM5RToPPxzoDOK3k7dID1D6IaVKYK2GY3oxut7kWUTz/dYSBENmYOYH8fIwx5DDDgWjh1NGBHfJeu7PB3/o4+3bSbyLJJ1FEWPp6LUc+mvCmMa0X1mdlZfh8q0f++pmg8ePhSI4WVgM7zQc80ohvFPAuZcU2qQniEvgwy/CxcQeW7oYA9B7HmI0YmHfGLbyHV5RAgTUYzPOXFwdKzb4t6LWylTyKsyiBN+32ME74PR/Y+8cnjoqv5yZVycqrE7PM+aPzij9UXxhoswzxPg2RYKdrYhwv7rQ2Sbm50J0i/PuxAhBPf0SODIpwIQc0OBvFjEiELoxNQJvXCC3zwpxPEe8/dbKaoUb2q2ZeGcXy1b76fqO3D0ZcmGgKZCfbsBwfkfhA6EvRTtfMZsF34UDUt9bsbXRV1JTd8+H0D4xAnrLxOOmO0TxH1mI9+FCbDYcyn338yHR472X7zfbIVYQlQl8GP42JS0A+QEgd3Z262ylzUbQFTvHsOGe8Yvjd1XJ5FmfRGHSOmp/5cS08/ZEJZ+1d5ndtg2oREIRCL9SsVs10YeZRM08b0QM90XIYVXs/HlH8bfIFr+EgAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=fddb554ec3dd9750fff2df0d05013168"/>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=f7c91586c31d9750fff2df0d050131bf"/>
@@ -507,7 +507,7 @@
         <connected_to/>
         <decision_table/>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
@@ -518,10 +518,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 00:27:42</sys_created_on>
         <sys_id>b81b5dcac3dd9750fff2df0d05013174</sys_id>
-        <sys_mod_count>21</sys_mod_count>
+        <sys_mod_count>22</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:38</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>7e9848dc-d988-433c-bf92-765782e1721e</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1Uy27bMBD8lUBnWdDTjXwzWgQI0DZAE+TSBsKKD5soRaokZcc1/O9d6uEYqY0WRY69ibPc3ZnlrPaB7lzbOfugl9aKlQoWX5/CQCiP4fc+UNCwYBEQrahwQquqB8JgA7LzgVt+tWxbozeMIkqFbSXsHs8GyVpIatjYowWDlRwzwWL/KuR2Lask1ExijXtnhFphuqB44jHwpCQJydJ5lsZxep0n9Tyrk5RmwCDDe1Pi+4ny1cceCS9q8f0Qt1MnbainlcRhwJ4dUxTpLzhIy8KgAUXBabM7IoYBvVPyBVgL5bBc4C8/W/ETa6dF4S9yhhoJG4LHYzVObYDJWgvC7lpPcEAc1HLMIVp2jfo86PDzZhw66aZ5I9JZrMdaT9qzGCnx+7Xefpka3gjVCxyDUhOQxxM4HEPdOWb9wzDJGixUNdC2OJzKP6bok5FLE60kHiIu9Rabev9EQDzxCGcE0Q3iH3r4EYzwKj5hGUweaNZgBal6r2E5Z1DCoR9L9aPzhAaBo5RqmAZesMSI1i2xz4aNrA/h70Y98eh+nybxNb/Os1k6r8tZXuTFrHxX0FlJSpbzhGdFmkbQWxVkZR04djh86+I4o3DR3W9V9i32ooSCF0lcnN+LfH5uL85sxOVlSP+wDP75/nIX4jj+vwynyyBsNZh61NY3/+ddePLGHzrYwTeUEWGRyIPHbqd/uw/s0ACCnEJbbb57CS/Y4RfU1mAdJQYAAA==</values>
@@ -534,7 +534,7 @@
         <connected_to>7e9848dc-d988-433c-bf92-765782e1721e</connected_to>
         <decision_table/>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</flow>
+        <flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</flow>
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
@@ -545,10 +545,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 00:31:58</sys_created_on>
         <sys_id>d30c1d4ec3dd9750fff2df0d050131b9</sys_id>
-        <sys_mod_count>23</sys_mod_count>
+        <sys_mod_count>24</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:38</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:22</sys_updated_on>
         <ui_id>e47839f5-c9b3-48c4-a30c-27cb49087dcb</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -620,12 +620,12 @@
         <description/>
         <flow_priority>MEDIUM</flow_priority>
         <internal_name>hr_reimbursement_lifecycl</internal_name>
-        <label_cache>[{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"2108f843-26b9-4545-975d-9c9e4f1f3522":["approval_conditions"]}},{"name":"undefined","label":" - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification","usedInstances":{"a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb":[null]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Reimbursement Request Record","reference":"x_2336406_hr_rei_0_reimbursement_request","reference_display":"Reimbursement Request","type":"reference","base_type":"reference","usedInstances":{"a0934838-82b0-40c8-8bb0-c499e9714208":["record"],"74dae23f-1d53-4470-bb4f-457a4d947ca0":["record"],"c7ceca7c-c8f7-4939-a68a-76edbe0f1be2":["record"],"4e087077-09f8-4aef-9f80-11b75fd8041f":["record"],"13299365-c273-45c1-bdb4-6a26e403126f":["record"],"2108f843-26b9-4545-975d-9c9e4f1f3522":["record"],"4d120f43-8119-4634-afbc-8be356f9c738":["record"],"33b0e7ea-9218-44d9-8265-ea795baeea84":["record"],"bc54fe81-db30-4477-819d-e0bc1af0099b":["record"],"b66033c2-9b19-4ae4-b896-c70469535d38":["record"],"a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb":[null,"conditions"],"782c1329-81fb-4923-ab57-7e96a670c9ba":["record"]},"attributes":{}},{"name":"Created_1.current.opened_by","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_2336406_hr_rei_0_reimbursement_request","column_name":"opened_by","usedInstances":{}},{"name":"Created_1.current.opened_by.manager.manager.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"2108f843-26b9-4545-975d-9c9e4f1f3522.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"7e9848dc-d988-433c-bf92-765782e1721e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.category.resolver_group","label":"Trigger - Record Created➛Reimbursement Request Record➛Category➛Resolver Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_2336406_hr_rei_0_reimbursement_category","column_name":"resolver_group","usedInstances":{"4e087077-09f8-4aef-9f80-11b75fd8041f":["assignment_group"]}},{"name":"33b0e7ea-9218-44d9-8265-ea795baeea84.email","label":"4 - Send Email➛email","reference":"sys_email","reference_display":"Email","type":"reference","base_type":"reference","usedInstances":{"74dae23f-1d53-4470-bb4f-457a4d947ca0":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Reimbursement Request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_2336406_hr_rei_0_reimbursement_request","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"9f5aa0ff-be9f-4dcb-9ae0-0a2345c7e226":[null]}},{"name":"Created_1.current.requester.manager.manager.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Requester➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"9f5aa0ff-be9f-4dcb-9ae0-0a2345c7e226.Records","label":"8 - Look Up Records➛Approval Records","reference":"sysapproval_approver","reference_display":"Approval","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <label_cache>[{"name":"9f5aa0ff-be9f-4dcb-9ae0-0a2345c7e226.Records","label":"8 - Look Up Records➛Approval Records","reference":"sysapproval_approver","reference_display":"Approval","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.requester.manager.manager.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Requester➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Reimbursement Request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_2336406_hr_rei_0_reimbursement_request","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"9f5aa0ff-be9f-4dcb-9ae0-0a2345c7e226":[null]}},{"name":"33b0e7ea-9218-44d9-8265-ea795baeea84.email","label":"4 - Send Email➛email","reference":"sys_email","reference_display":"Email","type":"reference","base_type":"reference","usedInstances":{"74dae23f-1d53-4470-bb4f-457a4d947ca0":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.category.resolver_group","label":"Trigger - Record Created➛Reimbursement Request Record➛Category➛Resolver Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_2336406_hr_rei_0_reimbursement_category","column_name":"resolver_group","usedInstances":{"4e087077-09f8-4aef-9f80-11b75fd8041f":["assignment_group"]}},{"name":"2108f843-26b9-4545-975d-9c9e4f1f3522.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"7e9848dc-d988-433c-bf92-765782e1721e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.opened_by.manager.manager.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"Created_1.current.opened_by","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_2336406_hr_rei_0_reimbursement_request","column_name":"opened_by","usedInstances":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Reimbursement Request Record","reference":"x_2336406_hr_rei_0_reimbursement_request","reference_display":"Reimbursement Request","type":"reference","base_type":"reference","usedInstances":{"a0934838-82b0-40c8-8bb0-c499e9714208":["record"],"74dae23f-1d53-4470-bb4f-457a4d947ca0":["record"],"c7ceca7c-c8f7-4939-a68a-76edbe0f1be2":["record"],"4e087077-09f8-4aef-9f80-11b75fd8041f":["record"],"13299365-c273-45c1-bdb4-6a26e403126f":["record"],"2108f843-26b9-4545-975d-9c9e4f1f3522":["record"],"4d120f43-8119-4634-afbc-8be356f9c738":["record"],"33b0e7ea-9218-44d9-8265-ea795baeea84":["record"],"bc54fe81-db30-4477-819d-e0bc1af0099b":["record"],"b66033c2-9b19-4ae4-b896-c70469535d38":["record"],"a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb":[null,"conditions"],"782c1329-81fb-4923-ab57-7e96a670c9ba":["record"]},"attributes":{}},{"name":"undefined","label":" - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification - Send Notification","usedInstances":{"a3a85a8d-081a-45d7-9b9f-53c1fe73d7cb":[null]},"attributes":{}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"Created_1.current.requester.manager","label":"Trigger - Record Created➛Reimbursement Request Record➛Requester➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"2108f843-26b9-4545-975d-9c9e4f1f3522":["approval_conditions"]}}]</label_cache>
         <master>true</master>
-        <name>HR Reimbursement Lifecycl</name>
+        <name>HR Reimbursement Lifecycle</name>
         <natlang/>
         <outputs/>
-        <parent_flow display_value="HR Reimbursement Lifecycl">f7c91586c31d9750fff2df0d050131bf</parent_flow>
+        <parent_flow display_value="HR Reimbursement Lifecycle">f7c91586c31d9750fff2df0d050131bf</parent_flow>
         <remote_trigger_id/>
         <run_as>system</run_as>
         <run_with_roles/>
@@ -637,7 +637,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>5aa425cec311d750fff2df0d05013183</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -645,7 +645,7 @@
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:40</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:25</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow_snapshot>
@@ -706,7 +706,7 @@
         <label>Record</label>
         <mandatory>true</mandatory>
         <max_length>200</max_length>
-        <model display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</model>
+        <model display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</model>
         <model_id>5aa425cec311d750fff2df0d05013183</model_id>
         <model_table>sys_hub_flow_snapshot</model_table>
         <name>var__m_sys_hub_flow_input_5aa425cec311d750fff2df0d05013183</name>
@@ -730,14 +730,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 01:09:34</sys_created_on>
         <sys_id>16a425cec311d750fff2df0d05013187</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:40</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:24</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -791,7 +791,7 @@
         <label>Table Name</label>
         <mandatory>false</mandatory>
         <max_length>200</max_length>
-        <model display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</model>
+        <model display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</model>
         <model_id>5aa425cec311d750fff2df0d05013183</model_id>
         <model_table>sys_hub_flow_snapshot</model_table>
         <name>var__m_sys_hub_flow_input_5aa425cec311d750fff2df0d05013183</name>
@@ -815,14 +815,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 01:09:35</sys_created_on>
         <sys_id>9ea425cec311d750fff2df0d0501319f</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:40</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:24</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -842,7 +842,7 @@
     <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
         <comment>Inicia o ciclo de vida sempre que uma nova solicitacao de reembolso e criada.</comment>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <name>Created</name>
         <published_version/>
@@ -868,7 +868,7 @@
         <comment/>
         <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <order>8</order>
         <parent_ui_id>e47839f5-c9b3-48c4-a30c-27cb49087dcb</parent_ui_id>
@@ -892,7 +892,7 @@
         <comment>Notifica o solicitante por e-mail assim que o reembolso e pago e encerrado (H11).</comment>
         <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <order>6</order>
         <parent_ui_id>7e9848dc-d988-433c-bf92-765782e1721e</parent_ui_id>
@@ -916,7 +916,7 @@
         <comment>Aguarda o resolvedor de RH realizar o pagamento e mover o status para Closed no formulario (H10).</comment>
         <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <order>5</order>
         <parent_ui_id>7e9848dc-d988-433c-bf92-765782e1721e</parent_ui_id>
@@ -940,7 +940,7 @@
         <comment>Notifica o solicitante por e-mail que o reembolso foi aprovado (H05)</comment>
         <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <order>4</order>
         <parent_ui_id>7e9848dc-d988-433c-bf92-765782e1721e</parent_ui_id>
@@ -964,7 +964,7 @@
         <comment>Move o status para Awaiting Payment (H06) e direciona o registro para o grupo resolvedor da categoria escolhida (H04).</comment>
         <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <order>3</order>
         <parent_ui_id>7e9848dc-d988-433c-bf92-765782e1721e</parent_ui_id>
@@ -988,7 +988,7 @@
         <comment>Dispara e-mail de reprovacao ao solicitante contendo o motivo registrado (H05).</comment>
         <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <order>10</order>
         <parent_ui_id>e47839f5-c9b3-48c4-a30c-27cb49087dcb</parent_ui_id>
@@ -1012,7 +1012,7 @@
         <comment/>
         <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <order>9</order>
         <parent_ui_id>e47839f5-c9b3-48c4-a30c-27cb49087dcb</parent_ui_id>
@@ -1033,10 +1033,10 @@
         <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
         <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
         <attributes/>
-        <comment>Solicita aprovacao ao gestor direto (opened_by.manager) do usuario solicitante (H02)</comment>
+        <comment>Solicita aprovacao ao gestor direto (requester.manager) do usuario solicitante (H02)</comment>
         <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <generation_source/>
         <order>1</order>
         <parent_ui_id/>
@@ -1044,13 +1044,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 01:09:35</sys_created_on>
         <sys_id>e6a425cec311d750fff2df0d050131b6</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 01:09:35</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:24</sys_updated_on>
         <ui_id>2108f843-26b9-4545-975d-9c9e4f1f3522</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1YXW/aPBT+K5WvKa9DIA3cVUWVNu1Dot1uShU5zgl4Mgmzk668iP++k9j5GLQMNnbRdTeRfD6c55w8jz9ytyYiIiNy4cc9GA57NHQodSn1B5z6LoTuhXfhMk5JhyRsARipgKcqwvEDk3lhWK+vFLAMosDp8lwpSLLNBv2R0EvJVp9tGFr4XMgI/WR0d98hS6ZwxgwUGa23XIdCkiwEiaGTCtM2xmy1LMZRyvMF4gpEZXxnM8fWc/ZmjB5MKuDQDoHHDJIIEEfMpIYOWbAkYlmqVmSUqRwNWHP0MZGrOmIukszUuWCPWvyPL3Z7RVwMWBi3PaiHge2PMcdjlrEbnJlnuarblQoO2rQkgpjlMrtq20zAx2Um0sSkZCyUVXYq80XywTSE1BO0PkeuEQQsizoL5Kas+GaefptUIK9FUnbElihTzmQ9YlmmRJhnBZw1AQllixdsuRTJLFiq9EGUyQhl0Z1JHHRjmX7Dd2oxS7qMF7i72FXWvUb7uDR/ZkoURbzHaTB50yF6pa8k07opBXsYfM0LJKYwW0JQdsG0oMjjSiyzS3zLA1jMm46le8j3cos3VDLTNWx/DHqu6/WpF8xVoEAEtHguwlxpU7+CrznobFcAk3bY2aQOO04VByCvVHFroW9VYjVRDoPS96MkyrSzD8ZhFeHsV4S1NJIwXHpCET59QYqwZb14SfxMDdD33AE+LmKXOj2H+uD5Ph9Sxn3PG/TdhkOIAGtgElnONM7d6OIEC/4BMCpqX1ocKCOL41mAlu4aP0wy26L6TWW0NO8dSfPnV37He01Ez8XtVpeNZafPf0YRxes+JQIX1DcFj7xe6A2pH51HMQ3P+747OGcc6Dl4zgAGkccHjvsHVESdfStz5D9B0liAbB+lKseumFqe40R1AKodUV1bWM/BtZIqh0/tIGX+1g5yOmn5lL4kbb2mYxXfSzZobSRf0lwlexQQzIUumfGsEloRxyniAJCVIt4alNuC2Ab/K3pw/+nh79dDf7CXaq3Dec1qniaRKBDrlirMygx6Al+AZ/oyWX26e+La3U0RIhrCVRepxGagNpv7XQX95mzHqe2AFtS3+FyC/llLrNaac55NauutOR1ap9Vc/1T3+hcmuddyj+F7uRYPG25FOTYI6d7+jTUlBvaUjKYkSROYks6UFFFBQa7SjBEIrnaUtvXGjHPFbLrTGja5EVvpMlLzOUTIzNL6gyUopWDtp/iHdkBHKvWNczgbm5bsNqm6RFU4TVfEzk53YwPKmf67Fe0db3CyHa//T3ynuDIF9aUCtzNc+06oyPvvtM7BelgWAAA=</values>
+        <values>H4sIAAAAAAAA/+1YW2/iOBT+K5WfKesQSANvVVGlWc1Fop15KVVknJPikUkY2+mURfz3OYmdy0DLwC7z0O28RPK5ON85+T5fcrcmIiYjchEmPRgOe3TmUepTGg44DX2Y+RfBhc84JR2SsgVgpAKeqRjHj0zmhWG9vlLADMSR1+W5UpCazQb9sdBLyVZfXBha+FzIGP1kdHffIUumcEYDiozWW65DIUk2A4mhkwrTNkazWhbjOOP5AnFFojK+d5lj5zl7N0YPJhVwaIfAk4E0BsSRMKmhQxYsjZnJ1IqMjMrRgDXHn1K5qiPmIjW2zgV70uIffLHfK+ISwMK460E9jFx/rDkZM8NucGZuclW3KxMctG1JDAnLpblq22zAp6URWWpTDJvJKjuT+SL9aBtC6glanyPXCAKWRZ0FcltWcjPPvk8qkNciLTviSpQZZ7IeMWOUmOWmgLMmIKFs8YItlyJ9iJYqexRlMkJZdB8kDrqJzL7jO7V4SLuMF7i72FXWvUb7uDR/YUoURXzAaTB50yF6pa8k07opBXsYfcsLJLYwV0JUdsG2oMjjSizNJb7lERzmTcfRfcb3cos3VLLTNWx/inq+H/RpEM1VpEBEtHguZrnStn4F33LQZlcAk3bY2aQOO04VByCvVHHroG9V4jRRDqPS97MkyrSzj9bhFOHtV4SzNJKwXHpGESF9RYpwZb16SfxKDdAP/AE+LhKfej2PhhCEIR9SxsMgGPT9hkOIAGtgElnONM7d6OIEC/4BMCpqXzocKCOH40WAju4aP0z6sEX1m8roaN47kuYvr/xe8JaInovbrS5by06ff48iitd9TgUuqO8KHgW9WTCkYXweJ3R23g/9wTnjQM8h8AYwiAM+8PzfoCLq7VuZ4/AZkiYCZPsoVTl2xdTyHCeqA1DtiOrawXoJrpNUOXxuBynzt3aQ00krpPQ1aestHav4XrJBayP5muUq3aOAaC50yYwXldCKOE4RB4CsFPG3RbktiG3w/0YP/h89/P/10B/spVrrcF6zmmdpLArEuqUKuzKDnsBX4EZfpqvPd89cu7vu7gGqi1RiD6A2m/tdBf3H2Y5T2wEtqG/xuQT9q5Y4rTXnPJfU1ltzOnROp7n+qe71r0xyb+Uew/dyLRk23IpzbBDSvf0ba0os7CkZTUmapTAlnSkpoqKCXKUZIxBc7Sht640d54q5dK81bHJjttJlpOZziJGZpfUnS1RKwdlP8Q/tgI5U6hvncDa2LdltUnWJqnDaroidne7GBZQz/XUr2jve4GQ7Xv+P+E5xZYrqSwVuZ7j2nVCR9z8A2AoBO1gWAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=e6a425cec311d750fff2df0d050131b6"/>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=5aa425cec311d750fff2df0d05013183"/>
@@ -1062,7 +1062,7 @@
         <connected_to/>
         <decision_table/>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
@@ -1073,10 +1073,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 01:09:35</sys_created_on>
         <sys_id>1aa425cec311d750fff2df0d050131b2</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:40</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:24</sys_updated_on>
         <ui_id>7e9848dc-d988-433c-bf92-765782e1721e</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1Vy2rbQBT9lTBrWejp2t4Zh0AgbaAJ2bRBXM3DHjrSqJqRHVf433tHD9u0Dm1olt15zn2de3QPbolubNVY86iXxsh1SRZfnj0iS4fh75aUUHCyIFSXTFqpy6wDPLIF1bjArbhaVlWtt5whyqSpFOyfLgbpRipW82FGBTV2srwmi/aXkGRYKwIQ4ZyGNI6mcRQE0SwJ82mchxGLgUOMDRXkXGHqaiR3ddch3qus7b5yuLG1LNfD+27o8jCCumaOVRh4hL9YXjJkvxCgDPdIASUDq+v9Eak5sPtSnYCNLC22Iy75xcgfODBKU5coOK5IeR88PrNBtB4W12ABqTTUNvWQSjdaUm56cRgX0Ci7Osf6hPvKrdqXWMjVWK1VU5SfekXIscH4jRBpDJLgldvUUR/2EA8bvfs8sryRZafKEFSagjq+wKJ2eWMdn5ZwxQtslBVQVaho5g5AdsXIpfDXCh++UHqHQ93N+UAdcR+FBf8G8esOfoJaui0+Yhss7mnmYCTNuvvEdigTJwePmL1ZKTDmtCSqm31vHMV+5WG5rNfHldBaVnaJk7d82OPg/X7uZ5fetlEYzMQsiSfRNJ9PkjRJJ/MPKZvM6ZwnIhRxGkU+dAcPKjMWLD8cvjZBEDN41SPv1fZt7ppDKtIwSC+7K5lectcFX73RUtEfLOW+5186KgiC/5b6Z0tJk/VGGHbrhr+jo56dffqZR62pNEjt0WG34/+MC+zxuCQ9h3a6/uaWOmGHn754gkaxBgAA</values>
@@ -1089,7 +1089,7 @@
         <connected_to>7e9848dc-d988-433c-bf92-765782e1721e</connected_to>
         <decision_table/>
         <display_text/>
-        <flow display_value="HR Reimbursement Lifecycl">5aa425cec311d750fff2df0d05013183</flow>
+        <flow display_value="HR Reimbursement Lifecycle">5aa425cec311d750fff2df0d05013183</flow>
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
@@ -1100,10 +1100,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 01:09:35</sys_created_on>
         <sys_id>aaa425cec311d750fff2df0d050131b4</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:40</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:57:24</sys_updated_on>
         <ui_id>e47839f5-c9b3-48c4-a30c-27cb49087dcb</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -1171,18 +1171,18 @@
         <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"26a465cec311d750fff2df0d05013104","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
         <plan_id>f7c91586c31d9750fff2df0d050131bf</plan_id>
-        <snapshot>c3613d0ac391d750fff2df0d05013195</snapshot>
+        <snapshot>5aa425cec311d750fff2df0d05013183</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-23 01:09:35</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>26a465cec311d750fff2df0d05013104</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-23 02:03:41</sys_updated_on>
-        <trigger display_value="">c7017dc6c391d750fff2df0d05013153</trigger>
+        <sys_updated_on>2026-12-28 02:57:25</sys_updated_on>
+        <trigger display_value="">724d6b6fc35d9390fff2df0d050131ef</trigger>
     </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=f7c91586c31d9750fff2df0d050131bf"/>
 </record_update>

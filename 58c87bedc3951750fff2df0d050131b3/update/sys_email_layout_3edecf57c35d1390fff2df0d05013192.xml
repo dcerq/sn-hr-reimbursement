@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_email_layout">
+    <sys_email_layout action="INSERT_OR_UPDATE">
+        <advanced>false</advanced>
+        <advanced_layout/>
+        <description/>
+        <layout><![CDATA[<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tbody>
+<tr>
+<td align="left" valign="middle">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0">
+<tbody>
+<tr>
+<td style="background-color: #1b365d; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; padding: 6px 8px; border-radius: 3px; letter-spacing: 0.5px;">HR</td>
+<td style="padding-left: 10px; font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; color: #1c1917; letter-spacing: 0.2px;">Reimbursement Services</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td align="right" valign="middle" style="font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #78716c; text-transform: uppercase; letter-spacing: 0.6px;">ServiceNow HR</td>
+</tr>
+</tbody>
+</table>]]></layout>
+        <name>Reimbursement – Standard Layout</name>
+        <sys_class_name>sys_email_layout</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 06:06:26</sys_created_on>
+        <sys_id>3edecf57c35d1390fff2df0d05013192</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Reimbursement – Standard Layout</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sys_email_layout_3edecf57c35d1390fff2df0d05013192</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:12:41</sys_updated_on>
+    </sys_email_layout>
+</record_update>

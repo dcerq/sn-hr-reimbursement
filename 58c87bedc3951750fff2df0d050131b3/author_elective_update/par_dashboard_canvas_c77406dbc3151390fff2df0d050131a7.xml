@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas">
+    <par_dashboard_canvas action="DELETE">
+        <dashboard display_value="Untitled">0f7406dbc3151390fff2df0d05013153</dashboard>
+        <dashboard_tab display_value="New Tab 6">0f7406dbc3151390fff2df0d050131a3</dashboard_tab>
+        <layout>[]</layout>
+        <sys_class_name>par_dashboard_canvas</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 00:41:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c77406dbc3151390fff2df0d050131a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>par_dashboard_canvas_c77406dbc3151390fff2df0d050131a7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 00:41:01</sys_updated_on>
+    </par_dashboard_canvas>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</application>
+        <file_path/>
+        <instance_id>11537b2bebb857d43a48f459bad0cd98</instance_id>
+        <instance_name>dev504100</instance_name>
+        <name>par_dashboard_canvas_c77406dbc3151390fff2df0d050131a7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="Untitled">0f7406dbc3151390fff2df0d05013153</dashboard><dashboard_tab display_value="New Tab 6">0f7406dbc3151390fff2df0d050131a3</dashboard_tab><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-27 00:41:01</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c77406dbc3151390fff2df0d050131a7</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package><sys_policy/><sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope><sys_update_name>par_dashboard_canvas_c77406dbc3151390fff2df0d050131a7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-27 00:41:01</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+        <payload_hash>-1144127867</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>ed245835c3991750fff2df0d0501315a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 00:41:01</sys_created_on>
+        <sys_id>0b7406dbc3151390fff2df0d050131aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b4f1973a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 00:41:01</sys_updated_on>
+        <type>PAR Dashboard Page Canvas</type>
+        <update_guid>c77406db17151390cea9249fb94d95a9</update_guid>
+        <update_guid_history>c77406db17151390cea9249fb94d95a9:-1144127867</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">09b6cb97c31d1390fff2df0d05013152</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 05:30:21</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_canvas">par_dashboard_canvas</sys_db_object>
+        <sys_id>1674e58076d44fe882b52698a5fef559</sys_id>
+        <sys_metadata>c77406dbc3151390fff2df0d050131a7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_scope_delete display_value="">08bd76e9515a44c8809ef480f129ff61</sys_scope_delete>
+        <sys_update_name>par_dashboard_canvas_c77406dbc3151390fff2df0d050131a7</sys_update_name>
+        <sys_update_version display_value="par_dashboard_canvas_c77406dbc3151390fff2df0d050131a7">0b7406dbc3151390fff2df0d050131aa</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 05:30:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

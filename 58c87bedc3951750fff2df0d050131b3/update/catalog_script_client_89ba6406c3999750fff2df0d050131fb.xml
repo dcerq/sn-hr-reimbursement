@@ -19,20 +19,41 @@
         <order/>
         <published_ref/>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
-    if (isLoading || newValue == '') {
-        return;
-    }
+	if (isLoading || newValue == '') {
+		return;
+	}
 
-    g_form.hideFieldMsg('expense_date', true);
+	g_form.hideFieldMsg('expense_date', true);
 
-    var expenseDate = new Date(newValue + 'T00:00:00'); // o t00... força o js para ler a data no fuso -03:00
-    var today = new Date();
-    today.setHours(0, 0, 0, 0); // para zerar a hora de hoje pr ameia noite, garantindo que hoje seja aceito e só amanha em diante seja bloqueado
+	var expenseDate = parseLocalDate(newValue);
+	if (!expenseDate) {
+		return;
+	}
 
-    if (expenseDate > today) {
-        g_form.clearValue('expense_date');
-        g_form.showFieldMsg('expense_date', 'Expense date cannot be in future.', 'error');
-    }
+	var today = new Date();
+	today.setHours(0, 0, 0, 0);
+
+	if (expenseDate > today) {
+		g_form.clearValue('expense_date');
+		g_form.showFieldMsg('expense_date', 'Expense date cannot be in future.', 'error');
+	}
+}
+
+function parseLocalDate(val) {
+	var parts;
+	if (/^\d{4}-\d{2}-\d{2}/.test(val)) {
+		parts = val.substring(0, 10).split('-');
+		return new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+	}
+	if (/^\d{2}\/\d{2}\/\d{4}/.test(val)) {
+		parts = val.substring(0, 10).split('/');
+		var p0 = parseInt(parts[0], 10);
+		var p1 = parseInt(parts[1], 10);
+		var yr = parseInt(parts[2], 10);
+		var isMDY = (p1 > 12) || (typeof g_user_date_format !== 'undefined' && g_user_date_format.indexOf('MM/dd') === 0 && p0 <= 12);
+		return isMDY ? new Date(yr, p0 - 1, p1) : new Date(yr, p1 - 1, p0);
+	}
+	return null;
 }]]></script>
         <sys_class_name>catalog_script_client</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -40,7 +61,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>89ba6406c3999750fff2df0d050131fb</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Block Future Expense Date</sys_name>
         <sys_overrides/>
         <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
@@ -48,11 +69,11 @@
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name>catalog_script_client_89ba6406c3999750fff2df0d050131fb</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-22 22:09:29</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:58:19</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>
-        <va_supported>true</va_supported>
+        <va_supported>false</va_supported>
         <variable_set/>
         <view/>
     </catalog_script_client>

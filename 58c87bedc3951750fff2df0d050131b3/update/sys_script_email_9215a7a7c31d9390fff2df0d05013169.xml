@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>reimbursement_amount_card</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(current, template, email, email_action, event) {
+    var brl = parseFloat(current.getValue('amount_brl'));
+    var usd = parseFloat(current.getValue('amount_usd'));
+    var rate = parseFloat(current.getValue('exchange_rate'));
+
+    var brlFmt = isNaN(brl) ? '0.00' : brl.toFixed(2);
+    var usdLine = '';
+    if (!isNaN(usd) && usd > 0) {
+        usdLine = 'USD ' + usd.toFixed(2);
+        if (!isNaN(rate) && rate > 0) {
+            usdLine += ' &nbsp;&middot;&nbsp; Applied rate: ' + rate.toFixed(4);
+        }
+    }
+
+    template.print(
+        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px 0; background-color:#F8FAFC; border:1px solid #E2E8F0; border-radius:4px;">' +
+        '<tr><td style="padding:18px 20px;">' +
+        '<div style="font-size:11px; text-transform:uppercase; letter-spacing:0.6px; color:#64748B; margin-bottom:4px;">Reimbursement Amount</div>' +
+        '<div style="font-size:24px; font-weight:bold; color:#0F172A; line-height:30px;">BRL ' + brlFmt + '</div>' +
+        (usdLine ? '<div style="font-size:12px; color:#64748B; margin-top:4px;">' + usdLine + '</div>' : '') +
+        '</td></tr></table>'
+    );
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 02:21:56</sys_created_on>
+        <sys_id>9215a7a7c31d9390fff2df0d05013169</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>reimbursement_amount_card</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sys_script_email_9215a7a7c31d9390fff2df0d05013169</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:21:56</sys_updated_on>
+    </sys_script_email>
+</record_update>

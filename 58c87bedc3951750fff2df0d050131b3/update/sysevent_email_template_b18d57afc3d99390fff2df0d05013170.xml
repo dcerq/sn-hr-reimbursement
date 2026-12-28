@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_email_template">
+    <sysevent_email_template action="INSERT_OR_UPDATE">
+        <collection>x_2336406_hr_rei_0_reimbursement_request</collection>
+        <email_layout display_value="Reimbursement – Standard Layout">3edecf57c35d1390fff2df0d05013192</email_layout>
+        <message/>
+        <message_html><![CDATA[<div style="display: none; max-height: 0; overflow: hidden;">Payment completed. Your reimbursement request is now closed.</div>
+<p style="margin: 0 0 4px 0; font-size: 18px; line-height: 26px; color: #1c1917;">Hello ${requester.first_name},</p>
+<p style="margin: 0 0 24px 0;">The payment for your reimbursement request <strong>${number}</strong> has been completed and the request is now <strong style="color: #166534;">closed</strong>.</p>
+<table style="margin: 0 0 24px 0;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 8px 4px; border-top: 3px solid #1B365D; font-size: 11px; font-weight: bold; color: #1b365d;" align="center" width="25%">1. Submitted</td>
+<td style="padding: 8px 4px; border-top: 3px solid #1B365D; font-size: 11px; font-weight: bold; color: #1b365d;" align="center" width="25%">2. Approved</td>
+<td style="padding: 8px 4px; border-top: 3px solid #1B365D; font-size: 11px; font-weight: bold; color: #1b365d;" align="center" width="25%">3. HR Payment</td>
+<td style="padding: 8px 4px; border-top: 3px solid #166534; font-size: 11px; font-weight: bold; color: #166534; background-color: #f0fdf4;" align="center" width="25%">4. Paid &amp; Closed</td>
+</tr>
+</tbody>
+</table>
+<p>${mail_script:reimbursement_amount_card}</p>
+<table style="font-size: 13px; border-top: 1px solid #E7E5E4;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4; color: #78716c;" width="38%">Category</td>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4;">${category}</td>
+</tr>
+<tr>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4; color: #78716c;">Expense date</td>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4;">${expense_date}</td>
+</tr>
+<tr>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4; color: #78716c;">Processed by</td>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4;">${assignment_group}</td>
+</tr>
+<tr>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4; color: #78716c;">Closed on</td>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4;">${closed_at}</td>
+</tr>
+</tbody>
+</table>
+<p style="margin: 20px 0 16px 0; font-size: 12px; color: #64748b;">This record is now locked for audit compliance and can no longer be edited.</p>
+<p style="margin: 0;">${mail_script:reimbursement_view_button}</p>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Reimbursement Paid</name>
+        <sms_alternate/>
+        <subject>Reimbursement ${number} paid</subject>
+        <sys_class_name>sysevent_email_template</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 01:48:32</sys_created_on>
+        <sys_id>b18d57afc3d99390fff2df0d05013170</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Reimbursement Paid</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sysevent_email_template_b18d57afc3d99390fff2df0d05013170</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:19:43</sys_updated_on>
+        <sys_version>2</sys_version>
+    </sysevent_email_template>
+</record_update>

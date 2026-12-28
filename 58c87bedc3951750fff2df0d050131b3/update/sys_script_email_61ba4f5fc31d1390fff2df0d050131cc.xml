@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>reimbursement_view_button</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(current, template, email, email_action, event) {
+    var url = gs.getProperty('glide.servlet.uri') + current.getLink(true);
+    template.print(
+        '<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>' +
+        '<td style="background-color:#1B365D; border-radius:3px;">' +
+        '<a href="' + url + '" style="display:inline-block; padding:10px 20px; font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; color:#FFFFFF; text-decoration:none;">View request</a>' +
+        '</td></tr></table>'
+    );
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 05:48:08</sys_created_on>
+        <sys_id>61ba4f5fc31d1390fff2df0d050131cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>reimbursement_view_button</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sys_script_email_61ba4f5fc31d1390fff2df0d050131cc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 05:48:08</sys_updated_on>
+    </sys_script_email>
+</record_update>

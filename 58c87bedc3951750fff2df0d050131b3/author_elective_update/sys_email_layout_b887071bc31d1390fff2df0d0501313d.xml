@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_email_layout">
+    <sys_email_layout action="DELETE">
+        <advanced>false</advanced>
+        <advanced_layout/>
+        <description/>
+        <layout><![CDATA[<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f5f5f4;">
+<tbody>
+<tr>
+<td align="center" style="padding: 32px 16px;">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="width: 560px; max-width: 560px; background-color: #ffffff; border: 1px solid #E7E5E4; border-top: 3px solid #1B365D;">
+<tbody>
+<tr>
+<td style="padding: 24px 32px 0 32px; font-family: Arial, Helvetica, sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: #78716c;">HR &middot; Reimbursements</td>
+</tr>
+<tr>
+<td style="padding: 16px 32px 32px 32px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22px; color: #292524;">${notification:body}</td>
+</tr>
+<tr>
+<td style="padding: 16px 32px; border-top: 1px solid #E7E5E4; font-family: Arial, Helvetica, sans-serif; font-size: 11px; line-height: 17px; color: #a8a29e;">Automated message from the HR Reimbursement application. Replies to this address are not monitored.</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>]]></layout>
+        <name>Reimbursement – Standard Layout</name>
+        <sys_class_name>sys_email_layout</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 05:47:32</sys_created_on>
+        <sys_id>b887071bc31d1390fff2df0d0501313d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reimbursement – Standard Layout</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sys_email_layout_b887071bc31d1390fff2df0d0501313d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 05:47:32</sys_updated_on>
+    </sys_email_layout>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</application>
+        <file_path/>
+        <instance_id>11537b2bebb857d43a48f459bad0cd98</instance_id>
+        <instance_name>dev504100</instance_name>
+        <name>sys_email_layout_b887071bc31d1390fff2df0d0501313d</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_email_layout"&gt;&lt;sys_email_layout action="INSERT_OR_UPDATE"&gt;&lt;advanced&gt;false&lt;/advanced&gt;&lt;advanced_layout/&gt;&lt;description/&gt;&lt;layout&gt;&lt;![CDATA[&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f5f5f4;"&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td align="center" style="padding: 32px 16px;"&gt;
+&lt;table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="width: 560px; max-width: 560px; background-color: #ffffff; border: 1px solid #E7E5E4; border-top: 3px solid #1B365D;"&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="padding: 24px 32px 0 32px; font-family: Arial, Helvetica, sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: #78716c;"&gt;HR &amp;middot; Reimbursements&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="padding: 16px 32px 32px 32px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22px; color: #292524;"&gt;${notification:body}&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="padding: 16px 32px; border-top: 1px solid #E7E5E4; font-family: Arial, Helvetica, sans-serif; font-size: 11px; line-height: 17px; color: #a8a29e;"&gt;Automated message from the HR Reimbursement application. Replies to this address are not monitored.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;]]&gt;&lt;/layout&gt;&lt;name&gt;Reimbursement – Standard Layout&lt;/name&gt;&lt;sys_class_name&gt;sys_email_layout&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-27 05:47:32&lt;/sys_created_on&gt;&lt;sys_id&gt;b887071bc31d1390fff2df0d0501313d&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Reimbursement – Standard Layout&lt;/sys_name&gt;&lt;sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0"&gt;58c87bedc3951750fff2df0d050131b3&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="HR Reimbursement"&gt;58c87bedc3951750fff2df0d050131b3&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_email_layout_b887071bc31d1390fff2df0d0501313d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-27 05:47:32&lt;/sys_updated_on&gt;&lt;/sys_email_layout&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1194137492</payload_hash>
+        <record_name>Reimbursement – Standard Layout</record_name>
+        <reverted_from/>
+        <source>ed245835c3991750fff2df0d0501315a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 05:47:32</sys_created_on>
+        <sys_id>c5aa0fd7c31d1390fff2df0d0501316e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b60a36e80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 05:47:32</sys_updated_on>
+        <type>Email Layout</type>
+        <update_guid>85aa0fd70d1d1390b694e0899616f36d</update_guid>
+        <update_guid_history>85aa0fd70d1d1390b694e0899616f36d:-1194137492</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 06:00:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_email_layout">sys_email_layout</sys_db_object>
+        <sys_id>0ba8b5e190a448c080d6428153156610</sys_id>
+        <sys_metadata>b887071bc31d1390fff2df0d0501313d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reimbursement – Standard Layout</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_scope_delete display_value="">08bd76e9515a44c8809ef480f129ff61</sys_scope_delete>
+        <sys_update_name>sys_email_layout_b887071bc31d1390fff2df0d0501313d</sys_update_name>
+        <sys_update_version display_value="sys_email_layout_b887071bc31d1390fff2df0d0501313d">c5aa0fd7c31d1390fff2df0d0501316e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 06:00:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -38,10 +38,7 @@
         <item_table/>
         <mandatory>false</mandatory>
         <message/>
-        <message_html><![CDATA[<p>Hello HR Manager,</p>
-<p>A new member has been added to an HR Reimbursement resolver group:</p>
-<p>- User added: ${user}<br>- Resolver Group: ${group}<br>- Added by: ${sys_created_by}<br>- Date/Time: ${sys_created_on}</p>
-<p>Please review access permissions if necessary.</p>]]></message_html>
+        <message_html/>
         <message_list/>
         <message_text/>
         <name>Notify HR Manager - New Resolver Group M</name>
@@ -55,7 +52,7 @@
         <send_self>true</send_self>
         <sms_alternate/>
         <style/>
-        <subject>HR Reimbursement: New member added to ${group}</subject>
+        <subject/>
         <subscribable>false</subscribable>
         <sys_class_name>sysevent_email_action</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -63,7 +60,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>bd055f75c3119750fff2df0d05013128</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_name>Notify HR Manager - New Resolver Group M</sys_name>
         <sys_overrides/>
         <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
@@ -71,9 +68,9 @@
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name>sysevent_email_action_bd055f75c3119750fff2df0d05013128</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-22 14:47:36</sys_updated_on>
+        <sys_updated_on>2026-12-28 02:05:48</sys_updated_on>
         <sys_version>2</sys_version>
-        <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+        <template display_value="Access Change">9ead57afc3d99390fff2df0d0501318a</template>
         <type>email</type>
         <weight>0</weight>
     </sysevent_email_action>

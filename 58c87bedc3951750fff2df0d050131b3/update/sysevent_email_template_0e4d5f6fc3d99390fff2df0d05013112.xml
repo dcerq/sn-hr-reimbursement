@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_email_template">
+    <sysevent_email_template action="INSERT_OR_UPDATE">
+        <collection>x_2336406_hr_rei_0_reimbursement_request</collection>
+        <email_layout display_value="Reimbursement – Standard Layout">3edecf57c35d1390fff2df0d05013192</email_layout>
+        <message/>
+        <message_html><![CDATA[<div style="display: none; max-height: 0; overflow: hidden;">Your request was not approved. Review the reason below.</div>
+<p style="margin: 0 0 4px 0; font-size: 18px; line-height: 26px; color: #1c1917;">Hello ${requester.first_name},</p>
+<p style="margin: 0 0 24px 0;">Your reimbursement request <strong>${number}</strong> was <strong style="color: #991b1b;">not approved</strong> by your manager.</p>
+<table style="margin: 0 0 24px 0;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 8px 4px; border-top: 3px solid #1B365D; font-size: 11px; font-weight: bold; color: #1b365d;" align="center" width="25%">1. Submitted</td>
+<td style="padding: 8px 4px; border-top: 3px solid #991B1B; font-size: 11px; font-weight: bold; color: #991b1b; background-color: #fef2f2;" align="center" width="25%">2. Not Approved</td>
+<td style="padding: 8px 4px; border-top: 3px solid #E7E5E4; font-size: 11px; color: #a8a29e;" align="center" width="25%">3. HR Payment</td>
+<td style="padding: 8px 4px; border-top: 3px solid #E7E5E4; font-size: 11px; color: #a8a29e;" align="center" width="25%">4. Closed</td>
+</tr>
+</tbody>
+</table>
+<table style="margin: 0 0 24px 0;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 14px 16px; background-color: #fef2f2; border-left: 3px solid #991B1B; font-size: 13px; line-height: 20px; color: #1c1917;"><span style="display: block; font-size: 11px; font-weight: bold; letter-spacing: 0.6px; text-transform: uppercase; color: #991b1b; margin-bottom: 4px;">Rejection Reason</span> ${rejection_reason}</td>
+</tr>
+</tbody>
+</table>
+<p>${mail_script:reimbursement_amount_card}</p>
+<table style="font-size: 13px; border-top: 1px solid #E7E5E4;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4; color: #78716c;" width="38%">Category</td>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4;">${category}</td>
+</tr>
+<tr>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4; color: #78716c;">Expense date</td>
+<td style="padding: 10px 0; border-bottom: 1px solid #E7E5E4;">${expense_date}</td>
+</tr>
+</tbody>
+</table>
+<p style="margin: 20px 0 16px 0; font-size: 12px; color: #64748b;">If you have questions about this decision, contact your manager before submitting a new request.</p>
+<p style="margin: 0;">${mail_script:reimbursement_view_button}</p>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Reimbursement Not Approved</name>
+        <sms_alternate/>
+        <subject>Reimbursement ${number} not approved</subject>
+        <sys_class_name>sysevent_email_template</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 01:48:09</sys_created_on>
+        <sys_id>0e4d5f6fc3d99390fff2df0d05013112</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Reimbursement Not Approved</sys_name>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name>sysevent_email_template_0e4d5f6fc3d99390fff2df0d05013112</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:19:14</sys_updated_on>
+        <sys_version>2</sys_version>
+    </sysevent_email_template>
+</record_update>
