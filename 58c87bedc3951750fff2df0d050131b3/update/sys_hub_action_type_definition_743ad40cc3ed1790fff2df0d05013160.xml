@@ -16,7 +16,7 @@
         <flow_priority/>
         <ih_action>true</ih_action>
         <internal_name>convert_brl_to_usd</internal_name>
-        <label_cache>[{"name":"{{action.amount_brl}}","label":"action➛amount_brl","type":"action","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].api_key}}","label":"step➛Get API Key➛api_key","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[228b1470-572d-4b97-9da0-7779b7565963].status_code}}","label":"step➛Call Free Currency API➛Status Code","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[228b1470-572d-4b97-9da0-7779b7565963].response_body}}","label":"step➛Call Free Currency API➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].success}}","label":"step➛Script step➛success","type":"step","ref":"","reference_display":"","base_type":"boolean","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","uiUniqueId":"1e46fdf1-f4fb-4e9c-b542-10cd1be48d67"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].exchange_rate}}","label":"step➛Script step➛exchange_rate","type":"step","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Floating Point Number","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"float","uiUniqueId":"dad3bda4-c8b5-4e9f-8a2c-10ff0f826b59"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].message}}","label":"step➛Script step➛message","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"361794e4-49d7-44ec-a807-fbe1aeca414c"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].amount_usd}}","label":"step➛Script step➛amount_usd","type":"step","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Floating Point Number","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"float","uiUniqueId":"36208178-a800-4931-8320-f2c151aef3dc"}}]</label_cache>
+        <label_cache>[{"name":"{{action.amount_brl}}","label":"action➛amount_brl","type":"action","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].api_key}}","label":"step➛Get API Key➛api_key","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[228b1470-572d-4b97-9da0-7779b7565963].status_code}}","label":"step➛Call Free Currency API➛Status Code","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[228b1470-572d-4b97-9da0-7779b7565963].response_body}}","label":"step➛Call Free Currency API➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].success}}","label":"step➛Script step➛success","type":"step","ref":"","reference_display":"","base_type":"boolean","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","uiUniqueId":"1e46fdf1-f4fb-4e9c-b542-10cd1be48d67"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].exchange_rate}}","label":"step➛Script step➛exchange_rate","type":"step","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Floating Point Number","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"float","uiUniqueId":"dad3bda4-c8b5-4e9f-8a2c-10ff0f826b59"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].message}}","label":"step➛Script step➛message","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"361794e4-49d7-44ec-a807-fbe1aeca414c"}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].base_url}}","label":"step➛Get API Key➛base_url","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"e5e5ca84-6d5a-482a-9394-2910b000c192"}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].base_currency}}","label":"step➛Get API Key➛base_currency","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"3bc89e4b-9bcd-496d-889b-63181cd62421"}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].currencies}}","label":"step➛Get API Key➛currencies","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"f02c15c7-65de-4c71-a2cd-04e170efd67c"}}]</label_cache>
         <master_snapshot>0a21a088c3215790fff2df0d0501311c</master_snapshot>
         <master_snapshot_digest/>
         <name>Convert BRL to USD</name>
@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>743ad40cc3ed1790fff2df0d05013160</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>27</sys_mod_count>
         <sys_name>Convert BRL to USD</sys_name>
         <sys_overrides/>
         <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
@@ -39,26 +39,12 @@
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_743ad40cc3ed1790fff2df0d05013160</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:32</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
     <sys_translated_text action="delete_multiple" query="documentkey=743ad40cc3ed1790fff2df0d05013160"/>
     <sys_variable_value action="delete_multiple" query="document_key=743ad40cc3ed1790fff2df0d05013160"/>
-    <sys_variable_value action="INSERT_OR_UPDATE">
-        <document>sys_hub_action_type_definition</document>
-        <document_key>743ad40cc3ed1790fff2df0d05013160</document_key>
-        <order>5</order>
-        <sys_class_name>sys_variable_value</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:17:00</sys_created_on>
-        <sys_id>21ef90c4c3215790fff2df0d050131a9</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:17:00</sys_updated_on>
-        <value/>
-        <variable display_value="amount_usd">6def90c4c3215790fff2df0d05013192</variable>
-    </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_type_definition</document>
         <document_key>743ad40cc3ed1790fff2df0d05013160</document_key>
@@ -205,10 +191,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:39</sys_created_on>
         <sys_id>34cd5c80c3215790fff2df0d050131a0</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:40</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:03:02</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=34cd5c80c3215790fff2df0d050131a0"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -219,12 +205,15 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>78cd5c80c3215790fff2df0d050131c0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:40</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:03:02</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    outputs.api_key = gs.getProperty('x_2336406_hr_rei_0.freecurrency_api_key', '');&#13;
-})(inputs, outputs);</value>
+        outputs.api_key = gs.getProperty('x_2336406_hr_rei_0.freecurrency_api_key', '');&#13;
+            outputs.base_url = gs.getProperty('x_2336406_hr_rei_0.freecurrency_base_url', '');&#13;
+                outputs.base_currency = gs.getProperty('x_2336406_hr_rei_0.freecurrency_base_currency', '');&#13;
+                    outputs.currencies = gs.getProperty('x_2336406_hr_rei_0.freecurrency_currencies', '');&#13;
+                    })(inputs, outputs);</value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -245,7 +234,259 @@
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=34cd5c80c3215790fff2df0d050131a0"/>
     <sys_translated_text action="delete_multiple" query="documentkey=34cd5c80c3215790fff2df0d050131a0"/>
     <sys_hub_step_ext_input action="delete_multiple" query="model=34cd5c80c3215790fff2df0d050131a0"/>
-    <sys_hub_step_ext_output action="delete_multiple" query="model=34cd5c80c3215790fff2df0d050131a0^sys_idNOT INbccd5c80c3215790fff2df0d050131ab"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=34cd5c80c3215790fff2df0d050131a0^sys_idNOT IN0270e410c3ad9790fff2df0d050131e4,8670e410c3ad9790fff2df0d050131ea,b970e410c3ad9790fff2df0d050131c3,bccd5c80c3215790fff2df0d050131ab"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=3bc89e4b-9bcd-496d-889b-63181cd62421</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>base_currency</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>base_currency</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get API Key">34cd5c80c3215790fff2df0d050131a0</model>
+        <model_id>34cd5c80c3215790fff2df0d050131a0</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_34cd5c80c3215790fff2df0d050131a0</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 19:57:58</sys_created_on>
+        <sys_id>0270e410c3ad9790fff2df0d050131e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 19:57:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=f02c15c7-65de-4c71-a2cd-04e170efd67c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>currencies</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>currencies</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get API Key">34cd5c80c3215790fff2df0d050131a0</model>
+        <model_id>34cd5c80c3215790fff2df0d050131a0</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_34cd5c80c3215790fff2df0d050131a0</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 19:57:58</sys_created_on>
+        <sys_id>8670e410c3ad9790fff2df0d050131ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 19:57:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=e5e5ca84-6d5a-482a-9394-2910b000c192</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>base_url</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>base_url</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get API Key">34cd5c80c3215790fff2df0d050131a0</model>
+        <model_id>34cd5c80c3215790fff2df0d050131a0</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_34cd5c80c3215790fff2df0d050131a0</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 19:57:57</sys_created_on>
+        <sys_id>b970e410c3ad9790fff2df0d050131c3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 19:57:57</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -332,6 +573,75 @@
     </sys_hub_step_ext_output>
     <sys_hub_input_scripts action="delete_multiple" query="instance=34cd5c80c3215790fff2df0d050131a0"/>
     <sys_documentation action="INSERT_OR_UPDATE">
+        <element>base_url</element>
+        <help/>
+        <hint/>
+        <label>base_url</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_34cd5c80c3215790fff2df0d050131a0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 19:57:58</sys_created_on>
+        <sys_id>0270e410c3ad9790fff2df0d050131c9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 19:57:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>base_currency</element>
+        <help/>
+        <hint/>
+        <label>base_currency</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_34cd5c80c3215790fff2df0d050131a0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 19:57:58</sys_created_on>
+        <sys_id>0670e410c3ad9790fff2df0d050131e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 19:57:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>currencies</element>
+        <help/>
+        <hint/>
+        <label>currencies</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_34cd5c80c3215790fff2df0d050131a0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 19:57:58</sys_created_on>
+        <sys_id>8a70e410c3ad9790fff2df0d050131ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 19:57:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
         <element>api_key</element>
         <help/>
         <hint/>
@@ -371,26 +681,12 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>41cd9c80c3215790fff2df0d05013112</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:41</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:28:18</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=41cd9c80c3215790fff2df0d05013112"/>
-    <sys_variable_value action="INSERT_OR_UPDATE">
-        <document>sys_hub_step_instance</document>
-        <document_key>41cd9c80c3215790fff2df0d05013112</document_key>
-        <order>200</order>
-        <sys_class_name>sys_variable_value</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:07:41</sys_created_on>
-        <sys_id>4dcd9c80c3215790fff2df0d0501314a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:41</sys_updated_on>
-        <value/>
-        <variable display_value="">0dcd9c80c3215790fff2df0d05013122</variable>
-    </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_step_instance</document>
         <document_key>41cd9c80c3215790fff2df0d05013112</document_key>
@@ -413,53 +709,33 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:41</sys_created_on>
         <sys_id>cdcd9c80c3215790fff2df0d05013148</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:41</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:28:18</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-// ... code ...&#13;
-})(inputs, outputs);&#13;
-(function execute(inputs, outputs) {&#13;
-    outputs.success = false;&#13;
-    outputs.exchange_rate = 0;&#13;
-    outputs.amount_usd = 0;&#13;
-    outputs.message = '';&#13;
+        outputs.success = false;&#13;
+            outputs.exchange_rate = 0;&#13;
+                outputs.message = '';&#13;
 &#13;
-    // 1. Se a API nao respondeu 200 ou veio vazia, para aqui&#13;
-    if (inputs.status_code != 200 || !inputs.response_body) {&#13;
-        outputs.message = 'Erro na API - HTTP ' + inputs.status_code;&#13;
-        return;&#13;
-    }&#13;
+                    if (inputs.status_code != 200) {&#13;
+                            outputs.message = 'Erro na API (' + inputs.status_code + '): ' + inputs.response_body;&#13;
+                                    return;&#13;
+                                        }&#13;
 &#13;
-    // 2. Tenta ler o JSON que a API mandou&#13;
-    var dados;&#13;
-    try {&#13;
-        dados = JSON.parse(inputs.response_body);&#13;
-    } catch (erro) {&#13;
-        outputs.message = 'Erro ao ler JSON: ' + erro.message;&#13;
-        return;&#13;
-    }&#13;
+                                            try {&#13;
+                                                    var body = JSON.parse(inputs.response_body);&#13;
+                                                            var rate = body.data.USD;&#13;
 &#13;
-    // 3. Pega a cotacao do dolar&#13;
-    var taxa = 0;&#13;
-    if (dados &amp;&amp; dados.data &amp;&amp; dados.data.USD) {&#13;
-        taxa = parseFloat(dados.data.USD);&#13;
-    }&#13;
-&#13;
-    if (!taxa || taxa &lt;= 0) {&#13;
-        outputs.message = 'Cotacao USD invalida na resposta';&#13;
-        return;&#13;
-    }&#13;
-&#13;
-    // 4. Converte BRL para USD com 2 casas decimais&#13;
-    var valorReais = parseFloat(inputs.amount_brl);&#13;
-    var valorDolar = (valorReais * taxa).toFixed(2);&#13;
-&#13;
-    outputs.success = true;&#13;
-    outputs.exchange_rate = taxa;&#13;
-    outputs.amount_usd = parseFloat(valorDolar);&#13;
-    outputs.message = 'HTTP 200 - OK';&#13;
-})(inputs, outputs);</value>
+                                                                    if (rate) {&#13;
+                                                                                outputs.success = true;&#13;
+                                                                                            outputs.exchange_rate = rate;&#13;
+                                                                                                    } else {&#13;
+                                                                                                                outputs.message = 'Cotacao USD nao retornada pela API.';&#13;
+                                                                                                                        }&#13;
+                                                                                                                            } catch (ex) {&#13;
+                                                                                                                                    outputs.message = 'Erro ao ler retorno da API: ' + ex.message;&#13;
+                                                                                                                                        }&#13;
+                                                                                                                                        })(inputs, outputs);</value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=41cd9c80c3215790fff2df0d05013112"/>
@@ -469,11 +745,11 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:41</sys_created_on>
         <sys_id>45cd9c80c3215790fff2df0d0501314a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:41</sys_updated_on>
+        <sys_updated_on>2026-12-29 19:57:59</sys_updated_on>
         <table>var__m_sys_hub_step_ext_input_41cd9c80c3215790fff2df0d05013112</table>
-        <value>{{action.amount_brl}}</value>
+        <value/>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>application</field>
@@ -526,91 +802,7 @@
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_41cd9c80c3215790fff2df0d05013112^id=41cd9c80c3215790fff2df0d05013112"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=41cd9c80c3215790fff2df0d05013112"/>
     <sys_translated_text action="delete_multiple" query="documentkey=41cd9c80c3215790fff2df0d05013112"/>
-    <sys_hub_step_ext_input action="delete_multiple" query="model=41cd9c80c3215790fff2df0d05013112^sys_idNOT IN0dcd9c80c3215790fff2df0d05013122,4dcd9c80c3215790fff2df0d0501311e,8dcd9c80c3215790fff2df0d05013118"/>
-    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=float,uiTypeLabel=Floating Point Number</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>amount_brl</element>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_type display_value="">float</internal_type>
-        <label/>
-        <mandatory>true</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Script step">41cd9c80c3215790fff2df0d05013112</model>
-        <model_id>41cd9c80c3215790fff2df0d05013112</model_id>
-        <model_table>sys_hub_step_instance</model_table>
-        <name>var__m_sys_hub_step_ext_input_41cd9c80c3215790fff2df0d05013112</name>
-        <next_element/>
-        <order>200</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_only_option/>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:07:40</sys_created_on>
-        <sys_id>0dcd9c80c3215790fff2df0d05013122</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:40</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=41cd9c80c3215790fff2df0d05013112^sys_idNOT IN4dcd9c80c3215790fff2df0d0501311e,8dcd9c80c3215790fff2df0d05013118"/>
     <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -779,7 +971,7 @@
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_step_ext_input>
-    <sys_hub_step_ext_output action="delete_multiple" query="model=41cd9c80c3215790fff2df0d05013112^sys_idNOT IN49cd9c80c3215790fff2df0d05013131,aee0a448c3215790fff2df0d0501316b,c5cd9c80c3215790fff2df0d05013127,cdcd9c80c3215790fff2df0d05013137"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=41cd9c80c3215790fff2df0d05013112^sys_idNOT IN49cd9c80c3215790fff2df0d05013131,c5cd9c80c3215790fff2df0d05013127,cdcd9c80c3215790fff2df0d05013137"/>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -868,90 +1060,6 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=float,uiTypeLabel=Floating Point Number,uiUniqueId=36208178-a800-4931-8320-f2c151aef3dc</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>amount_usd</element>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_type display_value="">float</internal_type>
-        <label>amount_usd</label>
-        <mandatory>false</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Script step">41cd9c80c3215790fff2df0d05013112</model>
-        <model_id>41cd9c80c3215790fff2df0d05013112</model_id>
-        <model_table>sys_hub_step_instance</model_table>
-        <name>var__m_sys_hub_step_ext_output_41cd9c80c3215790fff2df0d05013112</name>
-        <next_element/>
-        <order>4</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_only_option/>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:21:26</sys_created_on>
-        <sys_id>aee0a448c3215790fff2df0d0501316b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:21:26</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_step_ext_output>
-    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=1e46fdf1-f4fb-4e9c-b542-10cd1be48d67</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
@@ -1012,14 +1120,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>c5cd9c80c3215790fff2df0d05013127</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>27</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:28</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:28</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1141,29 +1249,6 @@
         <url_target/>
     </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>amount_usd</element>
-        <help/>
-        <hint/>
-        <label>amount_usd</label>
-        <language>en</language>
-        <name>var__m_sys_hub_step_ext_output_41cd9c80c3215790fff2df0d05013112</name>
-        <plural/>
-        <sys_class_name>sys_documentation</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:21:26</sys_created_on>
-        <sys_id>a6e0a448c3215790fff2df0d05013170</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:21:26</sys_updated_on>
-        <url/>
-        <url_target/>
-    </sys_documentation>
-    <sys_documentation action="INSERT_OR_UPDATE">
         <element>message</element>
         <help/>
         <hint/>
@@ -1226,10 +1311,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>70cd5c80c3215790fff2df0d050131c5</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:40</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:01:18</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=70cd5c80c3215790fff2df0d050131c5"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1254,10 +1339,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>38cd9c80c3215790fff2df0d0501310a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:40</sys_updated_on>
-        <value>https://api.freecurrencyapi.com/v1/latest</value>
+        <sys_updated_on>2026-12-29 20:01:18</sys_updated_on>
+        <value/>
         <variable display_value="Base URL">a67a8ef03b23320057a4a2e334efc472</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1296,10 +1381,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>b0cd9c80c3215790fff2df0d0501310b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:40</sys_updated_on>
-        <value>{"type":"ADV_NV","value":[{"attributes":{"mandatory":false,"omit_if_empty":false},"name":"base_currency","value":"BRL"},{"attributes":{"mandatory":false,"omit_if_empty":false},"name":"currencies","value":"USD"}]}</value>
+        <sys_updated_on>2026-12-29 20:01:18</sys_updated_on>
+        <value>{}</value>
         <variable display_value="Query Parameters">4328e2fb47222200b4fad7527c9a7164</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1377,11 +1462,11 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>7ccd9c80c3215790fff2df0d05013107</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:40</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:01:18</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
-        <value/>
+        <value>{{step[f778259a-40cb-4d78-9674-84a96cf4f882].base_url}}</value>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>capabilities</field>
@@ -1461,103 +1546,18 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>f4cd9c80c3215790fff2df0d05013108</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:40</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:01:18</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
-        <value/>
+        <value>{"type":"ADV_NV","value":[{"name":"base_currency","value":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].base_currency}}","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"currencies","value":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].currencies}}","attributes":{"omit_if_empty":false,"mandatory":false}}]}</value>
     </sys_element_mapping>
     <sys_translated_text action="delete_multiple" query="documentkey=70cd5c80c3215790fff2df0d050131c5"/>
     <sys_hub_step_ext_input action="delete_multiple" query="model=70cd5c80c3215790fff2df0d050131c5"/>
     <sys_hub_step_ext_output action="delete_multiple" query="model=70cd5c80c3215790fff2df0d050131c5"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=70cd5c80c3215790fff2df0d050131c5"/>
-    <sys_hub_action_input action="delete_multiple" query="model=743ad40cc3ed1790fff2df0d05013160^sys_idNOT INeccd5c80c3215790fff2df0d05013166"/>
-    <sys_hub_action_input action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=float,uiTypeLabel=Floating Point Number,uiUniqueId=78f99a53-9588-4869-8349-6525f34b0cda</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>amount_brl</element>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_type display_value="">float</internal_type>
-        <label>amount_brl</label>
-        <mandatory>true</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Convert BRL to USD">743ad40cc3ed1790fff2df0d05013160</model>
-        <model_id>743ad40cc3ed1790fff2df0d05013160</model_id>
-        <model_table>sys_hub_action_type_definition</model_table>
-        <name>var__m_sys_hub_action_input_743ad40cc3ed1790fff2df0d05013160</name>
-        <next_element/>
-        <order>1</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_only_option/>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_action_input</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:07:39</sys_created_on>
-        <sys_id>eccd5c80c3215790fff2df0d05013166</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:39</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_action_input>
-    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=eccd5c80c3215790fff2df0d05013166"/>
-    <sys_hub_action_output action="delete_multiple" query="model=743ad40cc3ed1790fff2df0d05013160^sys_idNOT IN1def90c4c3215790fff2df0d05013172,25ef90c4c3215790fff2df0d0501319a,4dcd9c80c3215790fff2df0d05013159,6def90c4c3215790fff2df0d05013192,c1cd9c80c3215790fff2df0d05013150,e1ef90c4c3215790fff2df0d0501317e"/>
+    <sys_hub_action_input action="delete_multiple" query="model=743ad40cc3ed1790fff2df0d05013160"/>
+    <sys_hub_action_output action="delete_multiple" query="model=743ad40cc3ed1790fff2df0d05013160^sys_idNOT IN1def90c4c3215790fff2df0d05013172,25ef90c4c3215790fff2df0d0501319a,4dcd9c80c3215790fff2df0d05013159,c1cd9c80c3215790fff2df0d05013150,e1ef90c4c3215790fff2df0d0501317e"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -1624,14 +1624,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:16:59</sys_created_on>
         <sys_id>1def90c4c3215790fff2df0d05013172</sys_id>
-        <sys_mod_count>11</sys_mod_count>
+        <sys_mod_count>25</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:28</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:28</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1693,7 +1693,7 @@
         <model_table>sys_hub_action_type_definition</model_table>
         <name>var__m_sys_hub_action_output_743ad40cc3ed1790fff2df0d05013160</name>
         <next_element/>
-        <order>6</order>
+        <order>5</order>
         <primary>false</primary>
         <read_only>false</read_only>
         <read_only_option/>
@@ -1712,14 +1712,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:17:00</sys_created_on>
         <sys_id>25ef90c4c3215790fff2df0d0501319a</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:19:12</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:01:19</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1800,14 +1800,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:41</sys_created_on>
         <sys_id>4dcd9c80c3215790fff2df0d05013159</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>27</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:28</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:29</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1822,94 +1822,6 @@
     </sys_hub_action_output>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4dcd9c80c3215790fff2df0d05013159"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=4dcd9c80c3215790fff2df0d05013159"/>
-    <sys_hub_action_output action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=float,uiTypeLabel=Floating Point Number,uiUniqueId=7b44443d-7f85-4b8e-b9e1-0036093d880d</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>amount_usd</element>
-        <element_prototype/>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_link/>
-        <internal_type display_value="">float</internal_type>
-        <label>amount_usd</label>
-        <mandatory>false</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Convert BRL to USD">743ad40cc3ed1790fff2df0d05013160</model>
-        <model_id>743ad40cc3ed1790fff2df0d05013160</model_id>
-        <model_table>sys_hub_action_type_definition</model_table>
-        <name>var__m_sys_hub_action_output_743ad40cc3ed1790fff2df0d05013160</name>
-        <next_element/>
-        <order>5</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_only_option/>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_action_output</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:16:59</sys_created_on>
-        <sys_id>6def90c4c3215790fff2df0d05013192</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:16:59</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_action_output>
-    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6def90c4c3215790fff2df0d05013192"/>
-    <sys_hub_input_scripts action="delete_multiple" query="instance=6def90c4c3215790fff2df0d05013192"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -2098,29 +2010,6 @@
         <sys_updated_on>2026-12-29 01:07:41</sys_updated_on>
     </sys_hub_action_status_metadata>
     <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=d1cd9c80c3215790fff2df0d0501316e"/>
-    <sys_documentation action="INSERT_OR_UPDATE">
-        <element>amount_brl</element>
-        <help/>
-        <hint/>
-        <label>amount_brl</label>
-        <language>en</language>
-        <name>var__m_sys_hub_action_input_743ad40cc3ed1790fff2df0d05013160</name>
-        <plural/>
-        <sys_class_name>sys_documentation</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:07:39</sys_created_on>
-        <sys_id>2ccd5c80c3215790fff2df0d0501316e</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:07:39</sys_updated_on>
-        <url/>
-        <url_target/>
-    </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_743ad40cc3ed1790fff2df0d05013160"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>exchange_rate</element>
@@ -2192,29 +2081,6 @@
         <url_target/>
     </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>amount_usd</element>
-        <help/>
-        <hint/>
-        <label>amount_usd</label>
-        <language>en</language>
-        <name>var__m_sys_hub_action_output_743ad40cc3ed1790fff2df0d05013160</name>
-        <plural/>
-        <sys_class_name>sys_documentation</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:17:00</sys_created_on>
-        <sys_id>a1ef90c4c3215790fff2df0d05013198</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:17:00</sys_updated_on>
-        <url/>
-        <url_target/>
-    </sys_documentation>
-    <sys_documentation action="INSERT_OR_UPDATE">
         <element>__dont_treat_as_error__</element>
         <help/>
         <hint/>
@@ -2265,17 +2131,17 @@
     <sys_hub_action_plan action="INSERT_OR_UPDATE">
         <action_id display_value="Convert BRL to USD">743ad40cc3ed1790fff2df0d05013160</action_id>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_hub_action_plan","id":"ee21e088c3215790fff2df0d050131ae","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
-        <snapshot>2621e088c3215790fff2df0d050131a7</snapshot>
+        <snapshot>a0b7e010c3ed9790fff2df0d050131a5</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:32</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>ee21e088c3215790fff2df0d050131ae</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:32</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
     </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -2292,7 +2158,7 @@
         <description/>
         <flow_priority/>
         <internal_name>convert_brl_to_usd</internal_name>
-        <label_cache>[{"name":"{{action.amount_brl}}","label":"action➛amount_brl","type":"action","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].api_key}}","label":"step➛Get API Key➛api_key","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[228b1470-572d-4b97-9da0-7779b7565963].status_code}}","label":"step➛Call Free Currency API➛Status Code","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[228b1470-572d-4b97-9da0-7779b7565963].response_body}}","label":"step➛Call Free Currency API➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].success}}","label":"step➛Script step➛success","type":"step","ref":"","reference_display":"","base_type":"boolean","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","uiUniqueId":"1e46fdf1-f4fb-4e9c-b542-10cd1be48d67"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].exchange_rate}}","label":"step➛Script step➛exchange_rate","type":"step","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Floating Point Number","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"float","uiUniqueId":"dad3bda4-c8b5-4e9f-8a2c-10ff0f826b59"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].message}}","label":"step➛Script step➛message","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"361794e4-49d7-44ec-a807-fbe1aeca414c"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].amount_usd}}","label":"step➛Script step➛amount_usd","type":"step","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Floating Point Number","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"float","uiUniqueId":"36208178-a800-4931-8320-f2c151aef3dc"}}]</label_cache>
+        <label_cache>[{"name":"{{action.amount_brl}}","label":"action➛amount_brl","type":"action","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].api_key}}","label":"step➛Get API Key➛api_key","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[228b1470-572d-4b97-9da0-7779b7565963].status_code}}","label":"step➛Call Free Currency API➛Status Code","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[228b1470-572d-4b97-9da0-7779b7565963].response_body}}","label":"step➛Call Free Currency API➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].success}}","label":"step➛Script step➛success","type":"step","ref":"","reference_display":"","base_type":"boolean","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","uiUniqueId":"1e46fdf1-f4fb-4e9c-b542-10cd1be48d67"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].exchange_rate}}","label":"step➛Script step➛exchange_rate","type":"step","ref":"","reference_display":"","base_type":"float","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Floating Point Number","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"float","uiUniqueId":"dad3bda4-c8b5-4e9f-8a2c-10ff0f826b59"}},{"name":"{{step[c590952d-e111-4cfe-96f5-0a79333f78e7].message}}","label":"step➛Script step➛message","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"361794e4-49d7-44ec-a807-fbe1aeca414c"}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].base_url}}","label":"step➛Get API Key➛base_url","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"e5e5ca84-6d5a-482a-9394-2910b000c192"}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].base_currency}}","label":"step➛Get API Key➛base_currency","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"3bc89e4b-9bcd-496d-889b-63181cd62421"}},{"name":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].currencies}}","label":"step➛Get API Key➛currencies","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"f02c15c7-65de-4c71-a2cd-04e170efd67c"}}]</label_cache>
         <master>true</master>
         <name>Convert BRL to USD</name>
         <natlang/>
@@ -2305,7 +2171,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>0a21a088c3215790fff2df0d0501311c</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -2313,7 +2179,7 @@
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_snapshot>
@@ -2346,20 +2212,6 @@
         <sys_updated_on>2026-12-29 01:22:32</sys_updated_on>
         <value>0</value>
         <variable display_value="Don't Treat as Error">6e21e088c3215790fff2df0d0501317f</variable>
-    </sys_variable_value>
-    <sys_variable_value action="INSERT_OR_UPDATE">
-        <document>sys_hub_action_type_snapshot</document>
-        <document_key>0a21a088c3215790fff2df0d0501311c</document_key>
-        <order>5</order>
-        <sys_class_name>sys_variable_value</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:32</sys_created_on>
-        <sys_id>a221e088c3215790fff2df0d050131a3</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:32</sys_updated_on>
-        <value/>
-        <variable display_value="amount_usd">6621e088c3215790fff2df0d0501318a</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_type_snapshot</document>
@@ -2480,26 +2332,12 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>1221a088c3215790fff2df0d050131f7</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=1221a088c3215790fff2df0d050131f7"/>
-    <sys_variable_value action="INSERT_OR_UPDATE">
-        <document>sys_hub_step_instance</document>
-        <document_key>1221a088c3215790fff2df0d050131f7</document_key>
-        <order>200</order>
-        <sys_class_name>sys_variable_value</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:31</sys_created_on>
-        <sys_id>2621e088c3215790fff2df0d05013147</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
-        <value/>
-        <variable display_value="amount_brl">d221e088c3215790fff2df0d0501310b</variable>
-    </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_step_instance</document>
         <document_key>1221a088c3215790fff2df0d050131f7</document_key>
@@ -2522,53 +2360,33 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>a621e088c3215790fff2df0d05013145</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-// ... code ...&#13;
-})(inputs, outputs);&#13;
-(function execute(inputs, outputs) {&#13;
-    outputs.success = false;&#13;
-    outputs.exchange_rate = 0;&#13;
-    outputs.amount_usd = 0;&#13;
-    outputs.message = '';&#13;
+        outputs.success = false;&#13;
+            outputs.exchange_rate = 0;&#13;
+                outputs.message = '';&#13;
 &#13;
-    // 1. Se a API nao respondeu 200 ou veio vazia, para aqui&#13;
-    if (inputs.status_code != 200 || !inputs.response_body) {&#13;
-        outputs.message = 'Erro na API - HTTP ' + inputs.status_code;&#13;
-        return;&#13;
-    }&#13;
+                    if (inputs.status_code != 200) {&#13;
+                            outputs.message = 'Erro na API (' + inputs.status_code + '): ' + inputs.response_body;&#13;
+                                    return;&#13;
+                                        }&#13;
 &#13;
-    // 2. Tenta ler o JSON que a API mandou&#13;
-    var dados;&#13;
-    try {&#13;
-        dados = JSON.parse(inputs.response_body);&#13;
-    } catch (erro) {&#13;
-        outputs.message = 'Erro ao ler JSON: ' + erro.message;&#13;
-        return;&#13;
-    }&#13;
+                                            try {&#13;
+                                                    var body = JSON.parse(inputs.response_body);&#13;
+                                                            var rate = body.data.USD;&#13;
 &#13;
-    // 3. Pega a cotacao do dolar&#13;
-    var taxa = 0;&#13;
-    if (dados &amp;&amp; dados.data &amp;&amp; dados.data.USD) {&#13;
-        taxa = parseFloat(dados.data.USD);&#13;
-    }&#13;
-&#13;
-    if (!taxa || taxa &lt;= 0) {&#13;
-        outputs.message = 'Cotacao USD invalida na resposta';&#13;
-        return;&#13;
-    }&#13;
-&#13;
-    // 4. Converte BRL para USD com 2 casas decimais&#13;
-    var valorReais = parseFloat(inputs.amount_brl);&#13;
-    var valorDolar = (valorReais * taxa).toFixed(2);&#13;
-&#13;
-    outputs.success = true;&#13;
-    outputs.exchange_rate = taxa;&#13;
-    outputs.amount_usd = parseFloat(valorDolar);&#13;
-    outputs.message = 'HTTP 200 - OK';&#13;
-})(inputs, outputs);</value>
+                                                                    if (rate) {&#13;
+                                                                                outputs.success = true;&#13;
+                                                                                            outputs.exchange_rate = rate;&#13;
+                                                                                                    } else {&#13;
+                                                                                                                outputs.message = 'Cotacao USD nao retornada pela API.';&#13;
+                                                                                                                        }&#13;
+                                                                                                                            } catch (ex) {&#13;
+                                                                                                                                    outputs.message = 'Erro ao ler retorno da API: ' + ex.message;&#13;
+                                                                                                                                        }&#13;
+                                                                                                                                        })(inputs, outputs);</value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=1221a088c3215790fff2df0d050131f7"/>
@@ -2635,91 +2453,7 @@
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_1221a088c3215790fff2df0d050131f7^id=1221a088c3215790fff2df0d050131f7"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=1221a088c3215790fff2df0d050131f7"/>
     <sys_translated_text action="delete_multiple" query="documentkey=1221a088c3215790fff2df0d050131f7"/>
-    <sys_hub_step_ext_input action="delete_multiple" query="model=1221a088c3215790fff2df0d050131f7^sys_idNOT INd221e088c3215790fff2df0d0501310b,da21a088c3215790fff2df0d050131fd,de21e088c3215790fff2df0d05013104"/>
-    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=float,uiTypeLabel=Floating Point Number</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>amount_brl</element>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_type display_value="">float</internal_type>
-        <label>amount_brl</label>
-        <mandatory>true</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Script step">1221a088c3215790fff2df0d050131f7</model>
-        <model_id>1221a088c3215790fff2df0d050131f7</model_id>
-        <model_table>sys_hub_step_instance</model_table>
-        <name>var__m_sys_hub_step_ext_input_1221a088c3215790fff2df0d050131f7</name>
-        <next_element/>
-        <order>200</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_only_option/>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:30</sys_created_on>
-        <sys_id>d221e088c3215790fff2df0d0501310b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=1221a088c3215790fff2df0d050131f7^sys_idNOT INda21a088c3215790fff2df0d050131fd,de21e088c3215790fff2df0d05013104"/>
     <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -2888,7 +2622,7 @@
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_step_ext_input>
-    <sys_hub_step_ext_output action="delete_multiple" query="model=1221a088c3215790fff2df0d050131f7^sys_idNOT IN5e21e088c3215790fff2df0d05013121,9a21e088c3215790fff2df0d05013134,d221e088c3215790fff2df0d05013112,d621e088c3215790fff2df0d0501311b"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=1221a088c3215790fff2df0d050131f7^sys_idNOT IN5e21e088c3215790fff2df0d05013121,d221e088c3215790fff2df0d05013112,d621e088c3215790fff2df0d0501311b"/>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -2977,90 +2711,6 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=float,uiTypeLabel=Floating Point Number,uiUniqueId=36208178-a800-4931-8320-f2c151aef3dc</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>amount_usd</element>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_type display_value="">float</internal_type>
-        <label>amount_usd</label>
-        <mandatory>false</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Script step">1221a088c3215790fff2df0d050131f7</model>
-        <model_id>1221a088c3215790fff2df0d050131f7</model_id>
-        <model_table>sys_hub_step_instance</model_table>
-        <name>var__m_sys_hub_step_ext_output_1221a088c3215790fff2df0d050131f7</name>
-        <next_element/>
-        <order>4</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_only_option/>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:31</sys_created_on>
-        <sys_id>9a21e088c3215790fff2df0d05013134</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_step_ext_output>
-    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=1e46fdf1-f4fb-4e9c-b542-10cd1be48d67</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
@@ -3121,14 +2771,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>d221e088c3215790fff2df0d05013112</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:31</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -3273,29 +2923,6 @@
         <url_target/>
     </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>amount_usd</element>
-        <help/>
-        <hint/>
-        <label>amount_usd</label>
-        <language>en</language>
-        <name>var__m_sys_hub_step_ext_output_1221a088c3215790fff2df0d050131f7</name>
-        <plural/>
-        <sys_class_name>sys_documentation</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:31</sys_created_on>
-        <sys_id>9e21e088c3215790fff2df0d05013138</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
-        <url/>
-        <url_target/>
-    </sys_documentation>
-    <sys_documentation action="INSERT_OR_UPDATE">
         <element>exchange_rate</element>
         <help/>
         <hint/>
@@ -3334,10 +2961,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>4621a088c3215790fff2df0d05013156</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=4621a088c3215790fff2df0d05013156"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3362,19 +2989,22 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>ce21a088c3215790fff2df0d0501319f</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    outputs.api_key = gs.getProperty('x_2336406_hr_rei_0.freecurrency_api_key', '');&#13;
-})(inputs, outputs);</value>
+        outputs.api_key = gs.getProperty('x_2336406_hr_rei_0.freecurrency_api_key', '');&#13;
+            outputs.base_url = gs.getProperty('x_2336406_hr_rei_0.freecurrency_base_url', '');&#13;
+                outputs.base_currency = gs.getProperty('x_2336406_hr_rei_0.freecurrency_base_currency', '');&#13;
+                    outputs.currencies = gs.getProperty('x_2336406_hr_rei_0.freecurrency_currencies', '');&#13;
+                    })(inputs, outputs);</value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_4621a088c3215790fff2df0d05013156^id=4621a088c3215790fff2df0d05013156"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=4621a088c3215790fff2df0d05013156"/>
     <sys_translated_text action="delete_multiple" query="documentkey=4621a088c3215790fff2df0d05013156"/>
     <sys_hub_step_ext_input action="delete_multiple" query="model=4621a088c3215790fff2df0d05013156"/>
-    <sys_hub_step_ext_output action="delete_multiple" query="model=4621a088c3215790fff2df0d05013156^sys_idNOT IN0e21a088c3215790fff2df0d0501315d"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=4621a088c3215790fff2df0d05013156^sys_idNOT IN0e21a088c3215790fff2df0d0501315d,40226414c3ad9790fff2df0d050131a0,48226414c3ad9790fff2df0d05013193,cc226414c3ad9790fff2df0d05013199"/>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -3459,7 +3089,282 @@
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=f02c15c7-65de-4c71-a2cd-04e170efd67c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>currencies</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>currencies</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get API Key">4621a088c3215790fff2df0d05013156</model>
+        <model_id>4621a088c3215790fff2df0d05013156</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_4621a088c3215790fff2df0d05013156</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:05:12</sys_created_on>
+        <sys_id>40226414c3ad9790fff2df0d050131a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=e5e5ca84-6d5a-482a-9394-2910b000c192</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>base_url</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>base_url</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get API Key">4621a088c3215790fff2df0d05013156</model>
+        <model_id>4621a088c3215790fff2df0d05013156</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_4621a088c3215790fff2df0d05013156</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:05:12</sys_created_on>
+        <sys_id>48226414c3ad9790fff2df0d05013193</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=3bc89e4b-9bcd-496d-889b-63181cd62421</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>base_currency</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>base_currency</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get API Key">4621a088c3215790fff2df0d05013156</model>
+        <model_id>4621a088c3215790fff2df0d05013156</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_4621a088c3215790fff2df0d05013156</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:05:12</sys_created_on>
+        <sys_id>cc226414c3ad9790fff2df0d05013199</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
     <sys_hub_input_scripts action="delete_multiple" query="instance=4621a088c3215790fff2df0d05013156"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>base_currency</element>
+        <help/>
+        <hint/>
+        <label>base_currency</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_4621a088c3215790fff2df0d05013156</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:05:12</sys_created_on>
+        <sys_id>40226414c3ad9790fff2df0d0501319e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>api_key</element>
         <help/>
@@ -3483,6 +3388,52 @@
         <url/>
         <url_target/>
     </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>currencies</element>
+        <help/>
+        <hint/>
+        <label>currencies</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_4621a088c3215790fff2df0d05013156</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:05:12</sys_created_on>
+        <sys_id>c0226414c3ad9790fff2df0d050131a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>base_url</element>
+        <help/>
+        <hint/>
+        <label>base_url</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_4621a088c3215790fff2df0d05013156</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:05:12</sys_created_on>
+        <sys_id>cc226414c3ad9790fff2df0d05013197</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:05:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
     <sys_hub_step_instance action="INSERT_OR_UPDATE">
         <action display_value="Convert BRL to USD">0a21a088c3215790fff2df0d0501311c</action>
         <cid>228b1470-572d-4b97-9da0-7779b7565963</cid>
@@ -3500,10 +3451,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>8a21a088c3215790fff2df0d050131a3</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:05:13</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=8a21a088c3215790fff2df0d050131a3"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3528,10 +3479,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>1621a088c3215790fff2df0d050131e3</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
-        <value>https://api.freecurrencyapi.com/v1/latest</value>
+        <sys_updated_on>2026-12-29 20:05:13</sys_updated_on>
+        <value/>
         <variable display_value="Base URL">a67a8ef03b23320057a4a2e334efc472</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3584,10 +3535,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>9e21a088c3215790fff2df0d050131e3</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
-        <value>{"type":"ADV_NV","value":[{"attributes":{"mandatory":false,"omit_if_empty":false},"name":"base_currency","value":"BRL"},{"attributes":{"mandatory":false,"omit_if_empty":false},"name":"currencies","value":"USD"}]}</value>
+        <sys_updated_on>2026-12-29 20:05:13</sys_updated_on>
+        <value>{}</value>
         <variable display_value="Query Parameters">4328e2fb47222200b4fad7527c9a7164</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3651,11 +3602,11 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>5a21a088c3215790fff2df0d050131e0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:05:13</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
-        <value/>
+        <value>{{step[f778259a-40cb-4d78-9674-84a96cf4f882].base_url}}</value>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>capabilities</field>
@@ -3735,103 +3686,18 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>d221a088c3215790fff2df0d050131e1</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:05:13</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
-        <value/>
+        <value>{"type":"ADV_NV","value":[{"name":"base_currency","value":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].base_currency}}","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"currencies","value":"{{step[f778259a-40cb-4d78-9674-84a96cf4f882].currencies}}","attributes":{"omit_if_empty":false,"mandatory":false}}]}</value>
     </sys_element_mapping>
     <sys_translated_text action="delete_multiple" query="documentkey=8a21a088c3215790fff2df0d050131a3"/>
     <sys_hub_step_ext_input action="delete_multiple" query="model=8a21a088c3215790fff2df0d050131a3"/>
     <sys_hub_step_ext_output action="delete_multiple" query="model=8a21a088c3215790fff2df0d050131a3"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=8a21a088c3215790fff2df0d050131a3"/>
-    <sys_hub_action_input action="delete_multiple" query="model=0a21a088c3215790fff2df0d0501311c^sys_idNOT IN8621a088c3215790fff2df0d05013121"/>
-    <sys_hub_action_input action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=float,uiTypeLabel=Floating Point Number,uiUniqueId=78f99a53-9588-4869-8349-6525f34b0cda</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>amount_brl</element>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_type display_value="">float</internal_type>
-        <label>amount_brl</label>
-        <mandatory>true</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Convert BRL to USD">0a21a088c3215790fff2df0d0501311c</model>
-        <model_id>0a21a088c3215790fff2df0d0501311c</model_id>
-        <model_table>sys_hub_action_type_snapshot</model_table>
-        <name>var__m_sys_hub_action_input_0a21a088c3215790fff2df0d0501311c</name>
-        <next_element/>
-        <order>1</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_only_option/>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_action_input</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:30</sys_created_on>
-        <sys_id>8621a088c3215790fff2df0d05013121</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_action_input>
-    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8621a088c3215790fff2df0d05013121"/>
-    <sys_hub_action_output action="delete_multiple" query="model=0a21a088c3215790fff2df0d0501311c^sys_idNOT IN2621e088c3215790fff2df0d05013159,2a21e088c3215790fff2df0d05013164,6621e088c3215790fff2df0d0501318a,6e21e088c3215790fff2df0d0501316b,6e21e088c3215790fff2df0d0501317f,aa21e088c3215790fff2df0d05013191"/>
+    <sys_hub_action_input action="delete_multiple" query="model=0a21a088c3215790fff2df0d0501311c"/>
+    <sys_hub_action_output action="delete_multiple" query="model=0a21a088c3215790fff2df0d0501311c^sys_idNOT IN2621e088c3215790fff2df0d05013159,2a21e088c3215790fff2df0d05013164,6e21e088c3215790fff2df0d0501316b,6e21e088c3215790fff2df0d0501317f,aa21e088c3215790fff2df0d05013191"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -3898,14 +3764,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>2621e088c3215790fff2df0d05013159</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -4008,94 +3874,6 @@
     </sys_hub_action_output>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2a21e088c3215790fff2df0d05013164"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=2a21e088c3215790fff2df0d05013164"/>
-    <sys_hub_action_output action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=float,uiTypeLabel=Floating Point Number,uiUniqueId=7b44443d-7f85-4b8e-b9e1-0036093d880d</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>amount_usd</element>
-        <element_prototype/>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_link/>
-        <internal_type display_value="">float</internal_type>
-        <label>amount_usd</label>
-        <mandatory>false</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Convert BRL to USD">0a21a088c3215790fff2df0d0501311c</model>
-        <model_id>0a21a088c3215790fff2df0d0501311c</model_id>
-        <model_table>sys_hub_action_type_snapshot</model_table>
-        <name>var__m_sys_hub_action_output_0a21a088c3215790fff2df0d0501311c</name>
-        <next_element/>
-        <order>5</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_only_option/>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_action_output</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:31</sys_created_on>
-        <sys_id>6621e088c3215790fff2df0d0501318a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_action_output>
-    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6621e088c3215790fff2df0d0501318a"/>
-    <sys_hub_input_scripts action="delete_multiple" query="instance=6621e088c3215790fff2df0d0501318a"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -4250,14 +4028,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>6e21e088c3215790fff2df0d0501317f</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -4319,7 +4097,7 @@
         <model_table>sys_hub_action_type_snapshot</model_table>
         <name>var__m_sys_hub_action_output_0a21a088c3215790fff2df0d0501311c</name>
         <next_element/>
-        <order>6</order>
+        <order>5</order>
         <primary>false</primary>
         <read_only>false</read_only>
         <read_only_option/>
@@ -4338,14 +4116,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>aa21e088c3215790fff2df0d05013191</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:05:14</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -4372,29 +4150,6 @@
         <sys_updated_on>2026-12-29 01:22:32</sys_updated_on>
     </sys_hub_action_status_metadata>
     <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=ee21e088c3215790fff2df0d050131a6"/>
-    <sys_documentation action="INSERT_OR_UPDATE">
-        <element>amount_brl</element>
-        <help/>
-        <hint/>
-        <label>amount_brl</label>
-        <language>en</language>
-        <name>var__m_sys_hub_action_input_0a21a088c3215790fff2df0d0501311c</name>
-        <plural/>
-        <sys_class_name>sys_documentation</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:30</sys_created_on>
-        <sys_id>4221a088c3215790fff2df0d0501314d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:30</sys_updated_on>
-        <url/>
-        <url_target/>
-    </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_0a21a088c3215790fff2df0d0501311c"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>__action_status__</element>
@@ -4408,29 +4163,6 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>2621e088c3215790fff2df0d05013171</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 01:22:31</sys_updated_on>
-        <url/>
-        <url_target/>
-    </sys_documentation>
-    <sys_documentation action="INSERT_OR_UPDATE">
-        <element>amount_usd</element>
-        <help/>
-        <hint/>
-        <label>amount_usd</label>
-        <language>en</language>
-        <name>var__m_sys_hub_action_output_0a21a088c3215790fff2df0d0501311c</name>
-        <plural/>
-        <sys_class_name>sys_documentation</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-29 01:22:31</sys_created_on>
-        <sys_id>2a21e088c3215790fff2df0d0501318f</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
