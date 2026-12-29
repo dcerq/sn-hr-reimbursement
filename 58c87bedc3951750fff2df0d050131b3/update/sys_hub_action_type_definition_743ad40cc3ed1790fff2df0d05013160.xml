@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>743ad40cc3ed1790fff2df0d05013160</sys_id>
-        <sys_mod_count>27</sys_mod_count>
+        <sys_mod_count>32</sys_mod_count>
         <sys_name>Convert BRL to USD</sys_name>
         <sys_overrides/>
         <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
@@ -39,7 +39,7 @@
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_743ad40cc3ed1790fff2df0d05013160</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:12</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -681,10 +681,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>41cd9c80c3215790fff2df0d05013112</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:28:18</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:01</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=41cd9c80c3215790fff2df0d05013112"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -709,33 +709,33 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:41</sys_created_on>
         <sys_id>cdcd9c80c3215790fff2df0d05013148</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:28:18</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:01</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-        outputs.success = false;&#13;
-            outputs.exchange_rate = 0;&#13;
-                outputs.message = '';&#13;
+    outputs.success = false;&#13;
+    outputs.exchange_rate = 0;&#13;
+    outputs.message = '';&#13;
 &#13;
-                    if (inputs.status_code != 200) {&#13;
-                            outputs.message = 'Erro na API (' + inputs.status_code + '): ' + inputs.response_body;&#13;
-                                    return;&#13;
-                                        }&#13;
+    if (inputs.status_code != 200) {&#13;
+        outputs.message = 'Erro na API (' + inputs.status_code + '): ' + inputs.response_body;&#13;
+        return;&#13;
+    }&#13;
 &#13;
-                                            try {&#13;
-                                                    var body = JSON.parse(inputs.response_body);&#13;
-                                                            var rate = body.data.USD;&#13;
+    try {&#13;
+        var body = JSON.parse(inputs.response_body);&#13;
+        var rate = body.data.USD;&#13;
 &#13;
-                                                                    if (rate) {&#13;
-                                                                                outputs.success = true;&#13;
-                                                                                            outputs.exchange_rate = rate;&#13;
-                                                                                                    } else {&#13;
-                                                                                                                outputs.message = 'Cotacao USD nao retornada pela API.';&#13;
-                                                                                                                        }&#13;
-                                                                                                                            } catch (ex) {&#13;
-                                                                                                                                    outputs.message = 'Erro ao ler retorno da API: ' + ex.message;&#13;
-                                                                                                                                        }&#13;
-                                                                                                                                        })(inputs, outputs);</value>
+        if (rate) {&#13;
+            outputs.success = true;&#13;
+            outputs.exchange_rate = rate;&#13;
+        } else {&#13;
+            outputs.message = 'Cotacao USD nao retornada pela API.';&#13;
+        }&#13;
+    } catch (ex) {&#13;
+        outputs.message = 'Erro ao ler retorno da API: ' + ex.message;&#13;
+    }&#13;
+})(inputs, outputs);</value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=41cd9c80c3215790fff2df0d05013112"/>
@@ -1120,14 +1120,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:40</sys_created_on>
         <sys_id>c5cd9c80c3215790fff2df0d05013127</sys_id>
-        <sys_mod_count>27</sys_mod_count>
+        <sys_mod_count>31</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:28</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:08</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1624,14 +1624,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:16:59</sys_created_on>
         <sys_id>1def90c4c3215790fff2df0d05013172</sys_id>
-        <sys_mod_count>25</sys_mod_count>
+        <sys_mod_count>29</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:28</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:08</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1800,14 +1800,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:07:41</sys_created_on>
         <sys_id>4dcd9c80c3215790fff2df0d05013159</sys_id>
-        <sys_mod_count>27</sys_mod_count>
+        <sys_mod_count>31</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:29</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:08</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -2131,17 +2131,17 @@
     <sys_hub_action_plan action="INSERT_OR_UPDATE">
         <action_id display_value="Convert BRL to USD">743ad40cc3ed1790fff2df0d05013160</action_id>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_hub_action_plan","id":"ee21e088c3215790fff2df0d050131ae","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
-        <snapshot>a0b7e010c3ed9790fff2df0d050131a5</snapshot>
+        <snapshot>13f8e4d0c3ed9790fff2df0d05013173</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:32</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>ee21e088c3215790fff2df0d050131ae</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:11</sys_updated_on>
     </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -2332,10 +2332,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:30</sys_created_on>
         <sys_id>1221a088c3215790fff2df0d050131f7</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:11</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=1221a088c3215790fff2df0d050131f7"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2360,33 +2360,33 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>a621e088c3215790fff2df0d05013145</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:11</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-        outputs.success = false;&#13;
-            outputs.exchange_rate = 0;&#13;
-                outputs.message = '';&#13;
+    outputs.success = false;&#13;
+    outputs.exchange_rate = 0;&#13;
+    outputs.message = '';&#13;
 &#13;
-                    if (inputs.status_code != 200) {&#13;
-                            outputs.message = 'Erro na API (' + inputs.status_code + '): ' + inputs.response_body;&#13;
-                                    return;&#13;
-                                        }&#13;
+    if (inputs.status_code != 200) {&#13;
+        outputs.message = 'Erro na API (' + inputs.status_code + '): ' + inputs.response_body;&#13;
+        return;&#13;
+    }&#13;
 &#13;
-                                            try {&#13;
-                                                    var body = JSON.parse(inputs.response_body);&#13;
-                                                            var rate = body.data.USD;&#13;
+    try {&#13;
+        var body = JSON.parse(inputs.response_body);&#13;
+        var rate = body.data.USD;&#13;
 &#13;
-                                                                    if (rate) {&#13;
-                                                                                outputs.success = true;&#13;
-                                                                                            outputs.exchange_rate = rate;&#13;
-                                                                                                    } else {&#13;
-                                                                                                                outputs.message = 'Cotacao USD nao retornada pela API.';&#13;
-                                                                                                                        }&#13;
-                                                                                                                            } catch (ex) {&#13;
-                                                                                                                                    outputs.message = 'Erro ao ler retorno da API: ' + ex.message;&#13;
-                                                                                                                                        }&#13;
-                                                                                                                                        })(inputs, outputs);</value>
+        if (rate) {&#13;
+            outputs.success = true;&#13;
+            outputs.exchange_rate = rate;&#13;
+        } else {&#13;
+            outputs.message = 'Cotacao USD nao retornada pela API.';&#13;
+        }&#13;
+    } catch (ex) {&#13;
+        outputs.message = 'Erro ao ler retorno da API: ' + ex.message;&#13;
+    }&#13;
+})(inputs, outputs);</value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=1221a088c3215790fff2df0d050131f7"/>
@@ -2771,14 +2771,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>d221e088c3215790fff2df0d05013112</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:31</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:11</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -3764,14 +3764,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>2621e088c3215790fff2df0d05013159</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:11</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -4028,14 +4028,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-29 01:22:31</sys_created_on>
         <sys_id>6e21e088c3215790fff2df0d0501317f</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:29:32</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:35:11</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

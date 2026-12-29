@@ -32,7 +32,9 @@
         <name>Confirm Payment</name>
         <onclick/>
         <order>100</order>
-        <script><![CDATA[current.setValue('state', 3);
+        <script><![CDATA[current.setValue('assigned_to', gs.getUserID());
+current.setValue('closed_by', gs.getUserID());
+current.setValue('state', 3);
 current.update();
 gs.addInfoMessage('Payment confirmed. Reimbursement closed.');
 action.setRedirectURL(current);]]></script>
@@ -48,7 +50,7 @@ action.setRedirectURL(current);]]></script>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>b9ee545cc36d9790fff2df0d05013179</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name>Confirm Payment</sys_name>
         <sys_overrides/>
         <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
@@ -56,7 +58,7 @@ action.setRedirectURL(current);]]></script>
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name>sys_ui_action_b9ee545cc36d9790fff2df0d05013179</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-29 20:25:35</sys_updated_on>
+        <sys_updated_on>2026-12-29 20:42:18</sys_updated_on>
         <table>x_2336406_hr_rei_0_reimbursement_request</table>
         <ui11_compatible>true</ui11_compatible>
         <ui16_compatible>false</ui16_compatible>

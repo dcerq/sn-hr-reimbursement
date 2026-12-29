@@ -4,41 +4,13 @@
             <element>integration_status</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-29 02:24:01</sys_created_on>
-            <sys_id>5f3f2c84c3a15790fff2df0d05013147</sys_id>
+            <sys_created_on>2026-12-29 20:47:36</sys_created_on>
+            <sys_id>c5db6498c3ed9790fff2df0d05013117</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Integration Details" display_value="Integration Details" name="x_2336406_hr_rei_0_reimbursement_request" sys_domain="global" view="Default view">0a7eec04c3a15790fff2df0d050131bd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-29 02:24:01</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>.split</element>
-            <position>1</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-29 02:24:01</sys_created_on>
-            <sys_id>db3f2c84c3a15790fff2df0d05013148</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="Integration Details" display_value="Integration Details" name="x_2336406_hr_rei_0_reimbursement_request" sys_domain="global" view="Default view">0a7eec04c3a15790fff2df0d050131bd</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-29 02:24:01</sys_updated_on>
-            <sys_user/>
-            <type>.split</type>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>integration_message</element>
-            <position>2</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-29 02:24:01</sys_created_on>
-            <sys_id>5b3f2c84c3a15790fff2df0d05013149</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="Integration Details" display_value="Integration Details" name="x_2336406_hr_rei_0_reimbursement_request" sys_domain="global" view="Default view">0a7eec04c3a15790fff2df0d050131bd</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-29 02:24:01</sys_updated_on>
+            <sys_updated_on>2026-12-29 20:47:36</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
