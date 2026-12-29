@@ -21,7 +21,7 @@
         <query/>
         <report/>
         <require_confirmation>true</require_confirmation>
-        <roles>x_2336406_hr_rei_0.hr_manager,x_2336406_hr_rei_0.hr_resolver</roles>
+        <roles>x_2336406_hr_rei_0.hr_resolver</roles>
         <route/>
         <screen/>
         <sys_class_name>sys_app_module</sys_class_name>
@@ -30,7 +30,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>83ff8b3dc3dd5750fff2df0d050131a1</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>My Group's Reimbursements</sys_name>
         <sys_overrides/>
         <sys_package display_value="HR Reimbursement" source="x_2336406_hr_rei_0">58c87bedc3951750fff2df0d050131b3</sys_package>
@@ -38,7 +38,7 @@
         <sys_scope display_value="HR Reimbursement">58c87bedc3951750fff2df0d050131b3</sys_scope>
         <sys_update_name>sys_app_module_83ff8b3dc3dd5750fff2df0d050131a1</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-22 14:21:23</sys_updated_on>
+        <sys_updated_on>2026-12-29 02:25:59</sys_updated_on>
         <timeline_page/>
         <title>My Group's Reimbursements</title>
         <uncancelable>false</uncancelable>

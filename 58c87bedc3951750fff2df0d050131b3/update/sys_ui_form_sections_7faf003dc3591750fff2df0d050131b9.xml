@@ -17,16 +17,16 @@
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-22 00:19:49</sys_created_on>
+            <sys_created_on>2026-12-29 02:20:39</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>73af003dc3591750fff2df0d050131c1</sys_id>
+            <sys_id>427eec04c3a15790fff2df0d050131c0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_2336406_hr_rei_0_reimbursement_request" name="x_2336406_hr_rei_0_reimbursement_request" sys_domain="global" view="Default view">7faf003dc3591750fff2df0d050131b9</sys_ui_form>
-            <sys_ui_section caption="Integration Details" display_value="Integration Details" name="x_2336406_hr_rei_0_reimbursement_request" sys_domain="global" view="Default view">37af003dc3591750fff2df0d050131b8</sys_ui_section>
+            <sys_ui_section caption="Integration Details" display_value="Integration Details" name="x_2336406_hr_rei_0_reimbursement_request" sys_domain="global" view="Default view">0a7eec04c3a15790fff2df0d050131bd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-22 00:19:49</sys_updated_on>
+            <sys_updated_on>2026-12-29 02:20:39</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_2336406_hr_rei_0_reimbursement_request</name>
